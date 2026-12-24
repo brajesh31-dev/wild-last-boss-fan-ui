@@ -1,0 +1,7 @@
+{
+  "component": "desk-constellation",
+  "walkthrough": "Seat Aster North, reject Mira North, seat Mira East, move Aster South.",
+  "expected": "Two scholars remain seated, North becomes empty.",
+  "boundary": "A destination occupied by another scholar rejects before old position is cleared.",
+  "sourceScenario": "../test.cjs"
+}
