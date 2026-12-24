@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-desk-constellation",
+  "version": "0.1.0",
+  "description": "Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "desk-constellation.css",
+    "desk-constellation.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "desk-constellation"
+  }
+}
