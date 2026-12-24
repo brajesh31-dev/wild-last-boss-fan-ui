@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-lantern-contrast",
+  "version": "0.1.0",
+  "description": "Compare two decorative lantern colors using relative luminance and show a contrast ratio preview.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "lantern-contrast.css",
+    "lantern-contrast.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "lantern-contrast"
+  }
+}
