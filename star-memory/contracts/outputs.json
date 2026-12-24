@@ -1,0 +1,9 @@
+{
+  "component": "star-memory",
+  "selectors": [
+    "#cards",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "One correct pair and one move, then zero."
+}
