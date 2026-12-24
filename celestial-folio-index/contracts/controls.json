@@ -1,0 +1,45 @@
+{
+  "component": "celestial-folio-index",
+  "controls": [
+    {
+      "element": "input",
+      "id": "query",
+      "type": "search",
+      "label": "Search"
+    },
+    {
+      "element": "select",
+      "id": "section",
+      "type": "select",
+      "label": "Section",
+      "options": [
+        {
+          "value": "All",
+          "text": "All"
+        },
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Stars",
+          "text": "Stars"
+        },
+        {
+          "value": "Garden",
+          "text": "Garden"
+        }
+      ],
+      "default": "All"
+    },
+    {
+      "element": "input",
+      "id": "limit",
+      "type": "range",
+      "label": "Latest folio",
+      "default": "8",
+      "min": "1",
+      "max": "8"
+    }
+  ]
+}
