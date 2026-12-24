@@ -1,0 +1,9 @@
+{
+  "component": "notice-atelier",
+  "selectors": [
+    "#notices",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Spacing becomes 18 pixels; note count drops from two to one."
+}
