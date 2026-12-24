@@ -1,0 +1,25 @@
+{
+  "component": "lantern-contrast",
+  "controls": [
+    {
+      "element": "input",
+      "id": "paper",
+      "type": "color",
+      "label": "Paper",
+      "default": "#f8efda"
+    },
+    {
+      "element": "input",
+      "id": "ink",
+      "type": "color",
+      "label": "Ink",
+      "default": "#34264c"
+    },
+    {
+      "element": "button",
+      "id": "swap",
+      "type": "button",
+      "label": "Swap inks"
+    }
+  ]
+}
