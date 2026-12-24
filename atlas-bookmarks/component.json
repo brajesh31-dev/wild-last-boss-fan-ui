@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-bookmarks",
+  "title": "Atlas Bookmarks",
+  "category": "Archive Desk",
+  "description": "Create numbered paper ribbon bookmarks with labels; duplicate pages are rejected and results sorted numerically.",
+  "entrypoint": "index.html",
+  "script": "atlas-bookmarks.js",
+  "stylesheet": "atlas-bookmarks.css",
+  "artwork": "assets/atlas-bookmarks.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "page",
+      "type": "number",
+      "label": "Page",
+      "default": "12",
+      "min": "1",
+      "max": "240"
+    },
+    {
+      "element": "input",
+      "id": "label",
+      "type": "input",
+      "label": "Label",
+      "default": "Lyra",
+      "maxlength": "32"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add bookmark"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Remove all"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
