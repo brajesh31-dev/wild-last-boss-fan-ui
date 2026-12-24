@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "notice-atelier",
+  "title": "Notice Atelier",
+  "category": "Study Hall",
+  "description": "Compose three fictional noticeboard cards and set compact or roomy spacing for preview.",
+  "entrypoint": "index.html",
+  "script": "notice-atelier.js",
+  "stylesheet": "notice-atelier.css",
+  "artwork": "assets/notice-atelier.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "headline",
+      "type": "input",
+      "label": "Headline",
+      "default": "Atlas club",
+      "maxlength": "35"
+    },
+    {
+      "element": "textarea",
+      "id": "body",
+      "type": "textarea",
+      "label": "Note",
+      "default": "Pens and paper at noon.",
+      "maxlength": "100"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Pin note"
+    },
+    {
+      "element": "select",
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "Compact",
+          "text": "Compact"
+        },
+        {
+          "value": "Roomy",
+          "text": "Roomy"
+        }
+      ],
+      "default": "Compact"
+    }
+  ],
+  "modelSelectors": [
+    "#notices",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
