@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "night-garden-gradient",
+  "title": "Night Garden Gradient",
+  "category": "Celestial Studio",
+  "description": "Preview a three-stop decorative gradient using personal colors, angle and movable midpoint.",
+  "entrypoint": "index.html",
+  "script": "night-garden-gradient.js",
+  "stylesheet": "night-garden-gradient.css",
+  "artwork": "assets/night-garden-gradient.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "color",
+      "label": "Start",
+      "default": "#34264c"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "color",
+      "label": "Middle",
+      "default": "#7a5894"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "color",
+      "label": "End",
+      "default": "#b88c44"
+    },
+    {
+      "element": "input",
+      "id": "angle",
+      "type": "range",
+      "label": "Angle",
+      "default": "45",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "stop",
+      "type": "range",
+      "label": "Middle stop",
+      "default": "50",
+      "min": "10",
+      "max": "90"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Export CSS"
+    }
+  ],
+  "modelSelectors": [
+    "#gradient",
+    "#css",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
