@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "armillary-alignment",
+  "title": "Armillary Alignment",
+  "category": "Celestial Studio",
+  "description": "Rotate three decorative rings to match their target angle offsets and show alignment tolerance.",
+  "entrypoint": "index.html",
+  "script": "armillary-alignment.js",
+  "stylesheet": "armillary-alignment.css",
+  "artwork": "assets/armillary-alignment.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "range",
+      "label": "Gold ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "range",
+      "label": "Violet ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "range",
+      "label": "Teal ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check alignment"
+    }
+  ],
+  "modelSelectors": [
+    "#rings",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
