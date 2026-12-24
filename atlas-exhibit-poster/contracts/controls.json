@@ -1,0 +1,59 @@
+{
+  "component": "atlas-exhibit-poster",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Title",
+      "default": "Celestial atlas",
+      "maxlength": "40"
+    },
+    {
+      "element": "input",
+      "id": "date",
+      "type": "input",
+      "label": "Date label",
+      "default": "Winter folios",
+      "maxlength": "24"
+    },
+    {
+      "element": "select",
+      "id": "theme",
+      "type": "select",
+      "label": "Accent",
+      "options": [
+        {
+          "value": "Gold",
+          "text": "Gold"
+        },
+        {
+          "value": "Violet",
+          "text": "Violet"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        }
+      ],
+      "default": "Gold"
+    },
+    {
+      "element": "select",
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "Portrait",
+          "text": "Portrait"
+        },
+        {
+          "value": "Landscape",
+          "text": "Landscape"
+        }
+      ],
+      "default": "Portrait"
+    }
+  ]
+}
