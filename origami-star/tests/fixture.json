@@ -1,0 +1,7 @@
+{
+  "component": "origami-star",
+  "walkthrough": "Choose eight points and rotate 40 degrees.",
+  "expected": "The polygon has 16 alternating vertices and the summary updates.",
+  "boundary": "The slider bounds prevent zero radii or invalid counts.",
+  "sourceScenario": "../test.cjs"
+}
