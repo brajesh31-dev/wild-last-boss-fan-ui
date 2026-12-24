@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "star-memory",
+  "title": "Star Memory",
+  "category": "Paper Atelier",
+  "description": "Match four decorative motif pairs using native buttons and a move counter. Wrong pair remains until the next selection.",
+  "entrypoint": "index.html",
+  "script": "star-memory.js",
+  "stylesheet": "star-memory.css",
+  "artwork": "assets/star-memory.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset puzzle"
+    }
+  ],
+  "modelSelectors": [
+    "#cards",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
