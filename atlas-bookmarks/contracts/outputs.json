@@ -1,0 +1,9 @@
+{
+  "component": "atlas-bookmarks",
+  "selectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "One ribbon remains and page 2 precedes page 12 while present."
+}
