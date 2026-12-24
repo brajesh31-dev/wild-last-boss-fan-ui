@@ -1,0 +1,7 @@
+{
+  "component": "librarian-roll",
+  "walkthrough": "Activate Aster once, Mira twice; export the roll.",
+  "expected": "Aster is Present, Mira Late; exported second record reflects Late.",
+  "boundary": "A third activation would cycle Late back to Absent.",
+  "sourceScenario": "../test.cjs"
+}
