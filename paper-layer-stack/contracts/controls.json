@@ -1,0 +1,53 @@
+{
+  "component": "paper-layer-stack",
+  "controls": [
+    {
+      "element": "select",
+      "id": "layer",
+      "type": "select",
+      "label": "Layer",
+      "options": [
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Wing",
+          "text": "Wing"
+        },
+        {
+          "value": "Seal",
+          "text": "Seal"
+        }
+      ],
+      "default": "Moon"
+    },
+    {
+      "element": "input",
+      "id": "opacity",
+      "type": "range",
+      "label": "Opacity",
+      "default": "65",
+      "min": "10",
+      "max": "100"
+    },
+    {
+      "element": "button",
+      "id": "apply",
+      "type": "button",
+      "label": "Apply opacity"
+    },
+    {
+      "element": "button",
+      "id": "front",
+      "type": "button",
+      "label": "Bring front"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo"
+    }
+  ]
+}
