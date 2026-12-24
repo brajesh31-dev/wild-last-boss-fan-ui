@@ -1,0 +1,32 @@
+{
+  "component": "reading-weight",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "range",
+      "label": "Short atlas",
+      "default": "0",
+      "min": "0",
+      "max": "20"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "range",
+      "label": "Journal",
+      "default": "0",
+      "min": "0",
+      "max": "30"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "range",
+      "label": "Manor folio",
+      "default": "0",
+      "min": "0",
+      "max": "50"
+    }
+  ]
+}
