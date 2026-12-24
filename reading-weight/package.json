@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-reading-weight",
+  "version": "0.1.0",
+  "description": "Track three fictional readings by completed pages and calculate a weighted total rather than average percentages.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "reading-weight.css",
+    "reading-weight.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "reading-weight"
+  }
+}
