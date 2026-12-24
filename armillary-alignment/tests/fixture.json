@@ -1,0 +1,7 @@
+{
+  "component": "armillary-alignment",
+  "walkthrough": "Set rings to 45, 120 and 270, check alignment.",
+  "expected": "Three rings match target tolerance.",
+  "boundary": "A difference greater than five degrees fails that ring; values are unrelated to real navigation.",
+  "sourceScenario": "../test.cjs"
+}
