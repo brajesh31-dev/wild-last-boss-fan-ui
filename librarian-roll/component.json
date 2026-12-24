@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "librarian-roll",
+  "title": "Librarian Roll",
+  "category": "Study Hall",
+  "description": "Toggle imaginary librarians through present/late/absent states and compute separate counts.",
+  "entrypoint": "index.html",
+  "script": "librarian-roll.js",
+  "stylesheet": "librarian-roll.css",
+  "artwork": "assets/librarian-roll.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset attendance"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export sample roll"
+    }
+  ],
+  "modelSelectors": [
+    "#roster",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
