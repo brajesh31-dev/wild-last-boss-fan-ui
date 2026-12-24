@@ -1,6 +1,6 @@
 {
   "component": "screen-lattice",
-  "walkthrough": "Choose 3 rows, 6 columns.",
+  "walkthrough": "Choose 3 rows, 6 columns. Inspect the named live model and verify the expected summary before resetting.",
   "expected": "18 panes and seven internal lines.",
   "boundary": "Inputs enforce two to eight subdivisions; outer perimeter remains one rect.",
   "sourceScenario": "../test.cjs"
