@@ -1,0 +1,7 @@
+{
+  "component": "craft-reserve",
+  "walkthrough": "Reserve two Paper, reject another twelve, release one.",
+  "expected": "The total ends at one reserved.",
+  "boundary": "Reject fractional, zero, oversize and negative resulting quantities.",
+  "sourceScenario": "../test.cjs"
+}
