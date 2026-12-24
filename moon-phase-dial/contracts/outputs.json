@@ -1,0 +1,10 @@
+{
+  "component": "moon-phase-dial",
+  "selectors": [
+    "#phase",
+    "#name",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Full is displayed and circle radius equals 90."
+}
