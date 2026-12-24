@@ -1,0 +1,23 @@
+{
+  "component": "moon-phase-dial",
+  "controls": [
+    {
+      "element": "input",
+      "id": "step",
+      "type": "range",
+      "label": "Phase",
+      "default": "0",
+      "min": "0",
+      "max": "7"
+    },
+    {
+      "element": "input",
+      "id": "scale",
+      "type": "range",
+      "label": "Scale",
+      "default": "75",
+      "min": "40",
+      "max": "100"
+    }
+  ]
+}
