@@ -1,0 +1,9 @@
+{
+  "component": "folio-sorter",
+  "selectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Vela leads ascending; Lyra leads descending; Amber and Draco tie stably."
+}
