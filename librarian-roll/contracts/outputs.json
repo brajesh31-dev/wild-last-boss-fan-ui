@@ -1,0 +1,9 @@
+{
+  "component": "librarian-roll",
+  "selectors": [
+    "#roster",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Aster is Present, Mira Late; exported second record reflects Late."
+}
