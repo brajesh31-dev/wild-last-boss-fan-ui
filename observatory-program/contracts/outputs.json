@@ -1,0 +1,9 @@
+{
+  "component": "observatory-program",
+  "selectors": [
+    "#slots",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Two accepted windows fill four slots and clear restores availability."
+}
