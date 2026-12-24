@@ -1,0 +1,60 @@
+{
+  "component": "star-tile-repeat",
+  "controls": [
+    {
+      "element": "select",
+      "id": "master",
+      "type": "select",
+      "label": "Master",
+      "options": [
+        {
+          "value": "0",
+          "text": "A"
+        },
+        {
+          "value": "1",
+          "text": "B"
+        },
+        {
+          "value": "2",
+          "text": "C"
+        },
+        {
+          "value": "3",
+          "text": "D"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "input",
+      "id": "ink",
+      "type": "color",
+      "label": "Ink",
+      "default": "#b88c44"
+    },
+    {
+      "element": "button",
+      "id": "paint",
+      "type": "button",
+      "label": "Paint master"
+    },
+    {
+      "element": "select",
+      "id": "pattern",
+      "type": "select",
+      "label": "Pattern",
+      "options": [
+        {
+          "value": "Repeat",
+          "text": "Repeat"
+        },
+        {
+          "value": "Mirror",
+          "text": "Mirror"
+        }
+      ],
+      "default": "Repeat"
+    }
+  ]
+}
