@@ -1,0 +1,31 @@
+{
+  "component": "shelf-insignia",
+  "controls": [
+    {
+      "element": "input",
+      "id": "prefix",
+      "type": "input",
+      "label": "Prefix",
+      "default": "LY",
+      "maxlength": "5"
+    },
+    {
+      "element": "input",
+      "id": "start",
+      "type": "number",
+      "label": "Start",
+      "default": "1",
+      "min": "1",
+      "max": "99"
+    },
+    {
+      "element": "input",
+      "id": "count",
+      "type": "range",
+      "label": "Count",
+      "default": "4",
+      "min": "1",
+      "max": "12"
+    }
+  ]
+}
