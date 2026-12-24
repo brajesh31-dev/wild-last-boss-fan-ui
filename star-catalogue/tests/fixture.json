@@ -1,0 +1,7 @@
+{
+  "component": "star-catalogue",
+  "walkthrough": "Favorite Ivory wing, choose Wing, rating 4 and Favorites only; then unfavorite.",
+  "expected": "One motif then zero after unfavorite.",
+  "boundary": "Favorite-only does not remove data; no real product rating or account.",
+  "sourceScenario": "../test.cjs"
+}
