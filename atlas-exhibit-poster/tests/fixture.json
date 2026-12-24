@@ -1,0 +1,7 @@
+{
+  "component": "atlas-exhibit-poster",
+  "walkthrough": "Enter Star display, choose Landscape and Teal.",
+  "expected": "Preview title updates and summary reads TEAL · LANDSCAPE.",
+  "boundary": "Blank title remains blank; text cannot execute code and no actual publishing occurs.",
+  "sourceScenario": "../test.cjs"
+}
