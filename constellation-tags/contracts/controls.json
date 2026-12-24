@@ -1,0 +1,17 @@
+{
+  "component": "constellation-tags",
+  "controls": [
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear tags"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Export tags"
+    }
+  ]
+}
