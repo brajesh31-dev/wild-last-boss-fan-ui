@@ -1,0 +1,7 @@
+{
+  "component": "folio-sorter",
+  "walkthrough": "Sort by Age and reverse.",
+  "expected": "Vela leads ascending; Lyra leads descending; Amber and Draco tie stably.",
+  "boundary": "Equal sort keys keep original order; reversing affects the comparison, not ties.",
+  "sourceScenario": "../test.cjs"
+}
