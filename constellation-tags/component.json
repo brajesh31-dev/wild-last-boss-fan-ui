@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "constellation-tags",
+  "title": "Constellation Tags",
+  "category": "Archive Desk",
+  "description": "Assign up to three unique constellation ribbon tags, toggle them independently and export the selected set.",
+  "entrypoint": "index.html",
+  "script": "constellation-tags.js",
+  "stylesheet": "constellation-tags.css",
+  "artwork": "assets/constellation-tags.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear tags"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Export tags"
+    }
+  ],
+  "modelSelectors": [
+    "#tags",
+    "#picked",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
