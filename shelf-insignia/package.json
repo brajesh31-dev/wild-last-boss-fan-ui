@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-shelf-insignia",
+  "version": "0.1.0",
+  "description": "Preview embossed numbered labels using a chosen prefix, count and start number with zero-padding.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "shelf-insignia.css",
+    "shelf-insignia.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "shelf-insignia"
+  }
+}
