@@ -1,0 +1,7 @@
+{
+  "component": "lantern-contrast",
+  "walkthrough": "Choose white and black, swap, then make both black.",
+  "expected": "The ratio is 21.00:1 for opposite extremes and 1.00:1 for identical colors.",
+  "boundary": "Ratio is symmetric under swapping; same color has minimum contrast.",
+  "sourceScenario": "../test.cjs"
+}
