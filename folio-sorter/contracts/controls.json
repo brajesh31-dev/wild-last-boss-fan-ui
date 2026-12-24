@@ -1,0 +1,32 @@
+{
+  "component": "folio-sorter",
+  "controls": [
+    {
+      "element": "select",
+      "id": "sort",
+      "type": "select",
+      "label": "Sort key",
+      "options": [
+        {
+          "value": "0",
+          "text": "Title"
+        },
+        {
+          "value": "1",
+          "text": "Age"
+        },
+        {
+          "value": "2",
+          "text": "Pages"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "dir",
+      "type": "button",
+      "label": "Reverse order"
+    }
+  ]
+}
