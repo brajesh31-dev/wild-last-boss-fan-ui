@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-coordinate-pin",
+  "title": "Atlas Coordinate Pin",
+  "category": "Celestial Studio",
+  "description": "Place a decorative coordinate marker on a bounded paper grid and mirror its x position.",
+  "entrypoint": "index.html",
+  "script": "atlas-coordinate-pin.js",
+  "stylesheet": "atlas-coordinate-pin.css",
+  "artwork": "assets/atlas-coordinate-pin.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "x",
+      "type": "range",
+      "label": "Column",
+      "default": "2",
+      "min": "0",
+      "max": "10"
+    },
+    {
+      "element": "input",
+      "id": "y",
+      "type": "range",
+      "label": "Row",
+      "default": "3",
+      "min": "0",
+      "max": "10"
+    },
+    {
+      "element": "button",
+      "id": "mirror",
+      "type": "button",
+      "label": "Mirror x"
+    }
+  ],
+  "modelSelectors": [
+    "#grid-svg",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
