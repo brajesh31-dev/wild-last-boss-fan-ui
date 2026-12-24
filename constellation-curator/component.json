@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "constellation-curator",
+  "title": "Constellation Curator",
+  "category": "Celestial Archive",
+  "description": "Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness.",
+  "entrypoint": "index.html",
+  "script": "constellation-curator.js",
+  "stylesheet": "constellation-curator.css",
+  "artwork": "assets/constellation-curator.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "star",
+      "type": "select",
+      "label": "Star",
+      "options": [
+        {
+          "value": "Lyra",
+          "text": "Lyra"
+        },
+        {
+          "value": "Vela",
+          "text": "Vela"
+        },
+        {
+          "value": "Carina",
+          "text": "Carina"
+        },
+        {
+          "value": "Cygnus",
+          "text": "Cygnus"
+        },
+        {
+          "value": "Draco",
+          "text": "Draco"
+        }
+      ],
+      "default": "Lyra"
+    },
+    {
+      "element": "button",
+      "id": "assign",
+      "type": "button",
+      "label": "Assign star"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo edit"
+    },
+    {
+      "element": "button",
+      "id": "reverse",
+      "type": "button",
+      "label": "Reverse route"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check constellation"
+    },
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset atlas"
+    }
+  ],
+  "modelSelectors": [
+    "#people",
+    "#map",
+    "#model",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
