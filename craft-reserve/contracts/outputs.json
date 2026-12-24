@@ -1,0 +1,9 @@
+{
+  "component": "craft-reserve",
+  "selectors": [
+    "#stocks",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The total ends at one reserved."
+}
