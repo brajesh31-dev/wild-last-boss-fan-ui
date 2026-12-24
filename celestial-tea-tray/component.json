@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "celestial-tea-tray",
+  "title": "Celestial Tea Tray",
+  "category": "Night Garden",
+  "description": "Place fictional paper cup tokens on a six-slot tray; each design has a two-cup quota.",
+  "entrypoint": "index.html",
+  "script": "celestial-tea-tray.js",
+  "stylesheet": "celestial-tea-tray.css",
+  "artwork": "assets/celestial-tea-tray.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "token",
+      "type": "select",
+      "label": "Token",
+      "options": [
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Star",
+          "text": "Star"
+        },
+        {
+          "value": "Cloud",
+          "text": "Cloud"
+        }
+      ],
+      "default": "Moon"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear tray"
+    }
+  ],
+  "modelSelectors": [
+    "#tray",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
