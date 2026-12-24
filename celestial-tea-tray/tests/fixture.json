@@ -1,0 +1,7 @@
+{
+  "component": "celestial-tea-tray",
+  "walkthrough": "Place Moon in two slots, attempt a third, switch Cloud and place again.",
+  "expected": "Three occupied slots, two Moon and one Cloud; duplicate cap is enforced.",
+  "boundary": "Occupied slots release their token; rejected quota consumes no slot.",
+  "sourceScenario": "../test.cjs"
+}
