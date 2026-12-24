@@ -1,0 +1,7 @@
+{
+  "component": "moon-phase-dial",
+  "walkthrough": "Select step 4 and scale 90.",
+  "expected": "Full is displayed and circle radius equals 90.",
+  "boundary": "This is decorative art, never an astronomical ephemeris or real date estimate.",
+  "sourceScenario": "../test.cjs"
+}
