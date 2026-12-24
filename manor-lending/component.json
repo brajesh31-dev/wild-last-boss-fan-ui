@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "manor-lending",
+  "title": "Manor Lending",
+  "category": "Archive Desk",
+  "description": "Check out and return fictional celestial folios with individual copy capacities and an overdue-free sample ledger.",
+  "entrypoint": "index.html",
+  "script": "manor-lending.js",
+  "stylesheet": "manor-lending.css",
+  "artwork": "assets/manor-lending.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "folio",
+      "type": "select",
+      "label": "Folio",
+      "options": [
+        {
+          "value": "Moon catalogue",
+          "text": "Moon catalogue"
+        },
+        {
+          "value": "Lyra atlas",
+          "text": "Lyra atlas"
+        },
+        {
+          "value": "Garden journal",
+          "text": "Garden journal"
+        }
+      ],
+      "default": "Moon catalogue"
+    },
+    {
+      "element": "button",
+      "id": "lend",
+      "type": "button",
+      "label": "Lend folio"
+    },
+    {
+      "element": "button",
+      "id": "back",
+      "type": "button",
+      "label": "Return folio"
+    }
+  ],
+  "modelSelectors": [
+    "#stock",
+    "#ledger",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
