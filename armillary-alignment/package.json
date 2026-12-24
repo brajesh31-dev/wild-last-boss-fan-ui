@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-armillary-alignment",
+  "version": "0.1.0",
+  "description": "Rotate three decorative rings to match their target angle offsets and show alignment tolerance.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "armillary-alignment.css",
+    "armillary-alignment.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "armillary-alignment"
+  }
+}
