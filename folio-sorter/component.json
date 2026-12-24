@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "folio-sorter",
+  "title": "Folio Sorter",
+  "category": "Archive Desk",
+  "description": "Sort imaginary scrolls by title, age or page length, with ascending/descending and stable tie ordering.",
+  "entrypoint": "index.html",
+  "script": "folio-sorter.js",
+  "stylesheet": "folio-sorter.css",
+  "artwork": "assets/folio-sorter.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "sort",
+      "type": "select",
+      "label": "Sort key",
+      "options": [
+        {
+          "value": "0",
+          "text": "Title"
+        },
+        {
+          "value": "1",
+          "text": "Age"
+        },
+        {
+          "value": "2",
+          "text": "Pages"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "dir",
+      "type": "button",
+      "label": "Reverse order"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
