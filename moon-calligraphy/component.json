@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "moon-calligraphy",
+  "title": "Moon Calligraphy",
+  "category": "Paper Atelier",
+  "description": "Compose plain-text calligraphy with writing mode, paper tone and a bounded font size.",
+  "entrypoint": "index.html",
+  "script": "moon-calligraphy.js",
+  "stylesheet": "moon-calligraphy.css",
+  "artwork": "assets/moon-calligraphy.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "words",
+      "type": "input",
+      "label": "Words",
+      "default": "Quiet moon",
+      "maxlength": "40"
+    },
+    {
+      "element": "select",
+      "id": "direction",
+      "type": "select",
+      "label": "Direction",
+      "options": [
+        {
+          "value": "horizontal-tb",
+          "text": "Horizontal"
+        },
+        {
+          "value": "vertical-rl",
+          "text": "Vertical"
+        }
+      ],
+      "default": "horizontal-tb"
+    },
+    {
+      "element": "input",
+      "id": "size",
+      "type": "range",
+      "label": "Size",
+      "default": "24",
+      "min": "16",
+      "max": "42"
+    }
+  ],
+  "modelSelectors": [
+    "#card",
+    "#letter",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
