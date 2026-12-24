@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "lantern-garden-grid",
+  "title": "Lantern Garden Grid",
+  "category": "Night Garden",
+  "description": "Arrange lantern markers on a decorative 3×3 grid with a no-adjacent-identical-color rule and clear/remove interaction.",
+  "entrypoint": "index.html",
+  "script": "lantern-garden-grid.js",
+  "stylesheet": "lantern-garden-grid.css",
+  "artwork": "assets/lantern-garden-grid.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "color",
+      "type": "select",
+      "label": "Color",
+      "options": [
+        {
+          "value": "Violet",
+          "text": "Violet"
+        },
+        {
+          "value": "Gold",
+          "text": "Gold"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        }
+      ],
+      "default": "Violet"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear grid"
+    }
+  ],
+  "modelSelectors": [
+    "#grid",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
