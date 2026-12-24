@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "craft-reserve",
+  "title": "Craft Reserve",
+  "category": "Study Hall",
+  "description": "Track fictional paper crafting stock and reservation counts separately, respecting available quantity.",
+  "entrypoint": "index.html",
+  "script": "craft-reserve.js",
+  "stylesheet": "craft-reserve.css",
+  "artwork": "assets/craft-reserve.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "stock",
+      "type": "select",
+      "label": "Stock",
+      "options": [
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Ribbon",
+          "text": "Ribbon"
+        },
+        {
+          "value": "Stamps",
+          "text": "Stamps"
+        }
+      ],
+      "default": "Paper"
+    },
+    {
+      "element": "input",
+      "id": "qty",
+      "type": "number",
+      "label": "Quantity",
+      "default": "2",
+      "min": "1",
+      "max": "12"
+    },
+    {
+      "element": "button",
+      "id": "reserve",
+      "type": "button",
+      "label": "Reserve"
+    },
+    {
+      "element": "button",
+      "id": "release",
+      "type": "button",
+      "label": "Release"
+    }
+  ],
+  "modelSelectors": [
+    "#stocks",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
