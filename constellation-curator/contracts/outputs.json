@@ -1,0 +1,11 @@
+{
+  "component": "constellation-curator",
+  "selectors": [
+    "#people",
+    "#map",
+    "#model",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo."
+}
