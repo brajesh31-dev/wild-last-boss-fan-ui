@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-layer-stack",
+  "title": "Paper Layer Stack",
+  "category": "Paper Atelier",
+  "description": "Reorder three translucent decorative paper layers, adjust selected opacity and restore previous edits.",
+  "entrypoint": "index.html",
+  "script": "paper-layer-stack.js",
+  "stylesheet": "paper-layer-stack.css",
+  "artwork": "assets/paper-layer-stack.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "layer",
+      "type": "select",
+      "label": "Layer",
+      "options": [
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Wing",
+          "text": "Wing"
+        },
+        {
+          "value": "Seal",
+          "text": "Seal"
+        }
+      ],
+      "default": "Moon"
+    },
+    {
+      "element": "input",
+      "id": "opacity",
+      "type": "range",
+      "label": "Opacity",
+      "default": "65",
+      "min": "10",
+      "max": "100"
+    },
+    {
+      "element": "button",
+      "id": "apply",
+      "type": "button",
+      "label": "Apply opacity"
+    },
+    {
+      "element": "button",
+      "id": "front",
+      "type": "button",
+      "label": "Bring front"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo"
+    }
+  ],
+  "modelSelectors": [
+    "#collage",
+    "#layers",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
