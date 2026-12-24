@@ -1,0 +1,10 @@
+{
+  "component": "night-garden-gradient",
+  "selectors": [
+    "#gradient",
+    "#css",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Summary and CSS export contain matching angle and midpoint."
+}
