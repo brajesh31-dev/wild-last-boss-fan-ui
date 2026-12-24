@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-celestial-tea-tray",
+  "version": "0.1.0",
+  "description": "Place fictional paper cup tokens on a six-slot tray; each design has a two-cup quota.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "celestial-tea-tray.css",
+    "celestial-tea-tray.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "celestial-tea-tray"
+  }
+}
