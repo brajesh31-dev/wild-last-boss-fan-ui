@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-constellation-curator",
+  "version": "0.1.0",
+  "description": "Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "constellation-curator.css",
+    "constellation-curator.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "constellation-curator"
+  }
+}
