@@ -1,0 +1,9 @@
+{
+  "component": "lantern-garden-grid",
+  "selectors": [
+    "#grid",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Different neighbor colors are accepted; removal decreases count."
+}
