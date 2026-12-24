@@ -1,0 +1,7 @@
+{
+  "component": "paper-layer-stack",
+  "walkthrough": "Bring Moon front, set opacity 30, undo.",
+  "expected": "Moon remains front but opacity returns to 65%.",
+  "boundary": "Undo takes cloned layer objects so editing opacity cannot mutate a saved snapshot.",
+  "sourceScenario": "../test.cjs"
+}
