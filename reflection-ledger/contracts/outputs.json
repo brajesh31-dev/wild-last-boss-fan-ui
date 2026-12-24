@@ -1,0 +1,9 @@
+{
+  "component": "reflection-ledger",
+  "selectors": [
+    "#journal",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Zero visible entries but one saved entry, present in the JSON export."
+}
