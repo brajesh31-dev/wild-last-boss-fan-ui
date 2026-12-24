@@ -1,0 +1,10 @@
+{
+  "component": "constellation-tags",
+  "selectors": [
+    "#tags",
+    "#picked",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Only three unique tags are saved; removing Moon leaves two."
+}
