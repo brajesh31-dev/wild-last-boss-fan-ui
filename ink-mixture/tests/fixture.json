@@ -1,0 +1,7 @@
+{
+  "component": "ink-mixture",
+  "walkthrough": "Choose black and white and blend 25%, then 100%.",
+  "expected": "Hex output is #404040, then #ffffff.",
+  "boundary": "Endpoints equal their chosen color; fractional channels round to integers.",
+  "sourceScenario": "../test.cjs"
+}
