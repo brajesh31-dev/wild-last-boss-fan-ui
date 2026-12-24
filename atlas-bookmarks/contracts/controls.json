@@ -1,0 +1,34 @@
+{
+  "component": "atlas-bookmarks",
+  "controls": [
+    {
+      "element": "input",
+      "id": "page",
+      "type": "number",
+      "label": "Page",
+      "default": "12",
+      "min": "1",
+      "max": "240"
+    },
+    {
+      "element": "input",
+      "id": "label",
+      "type": "input",
+      "label": "Label",
+      "default": "Lyra",
+      "maxlength": "32"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add bookmark"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Remove all"
+    }
+  ]
+}
