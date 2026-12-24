@@ -1,0 +1,50 @@
+{
+  "component": "night-garden-gradient",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "color",
+      "label": "Start",
+      "default": "#34264c"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "color",
+      "label": "Middle",
+      "default": "#7a5894"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "color",
+      "label": "End",
+      "default": "#b88c44"
+    },
+    {
+      "element": "input",
+      "id": "angle",
+      "type": "range",
+      "label": "Angle",
+      "default": "45",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "stop",
+      "type": "range",
+      "label": "Middle stop",
+      "default": "50",
+      "min": "10",
+      "max": "90"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Export CSS"
+    }
+  ]
+}
