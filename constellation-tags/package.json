@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-constellation-tags",
+  "version": "0.1.0",
+  "description": "Assign up to three unique constellation ribbon tags, toggle them independently and export the selected set.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "constellation-tags.css",
+    "constellation-tags.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "constellation-tags"
+  }
+}
