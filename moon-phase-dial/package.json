@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-moon-phase-dial",
+  "version": "0.1.0",
+  "description": "Select eight illustrative moon silhouettes and independently adjust decorative scale. This is a diagram of labels, not real date forecasting.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "moon-phase-dial.css",
+    "moon-phase-dial.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "moon-phase-dial"
+  }
+}
