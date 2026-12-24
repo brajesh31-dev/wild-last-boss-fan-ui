@@ -1,0 +1,38 @@
+{
+  "component": "armillary-alignment",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "range",
+      "label": "Gold ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "range",
+      "label": "Violet ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "range",
+      "label": "Teal ring",
+      "default": "0",
+      "min": "0",
+      "max": "360"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check alignment"
+    }
+  ]
+}
