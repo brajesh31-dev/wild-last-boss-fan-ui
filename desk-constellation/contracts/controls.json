@@ -1,0 +1,67 @@
+{
+  "component": "desk-constellation",
+  "controls": [
+    {
+      "element": "select",
+      "id": "scholar",
+      "type": "select",
+      "label": "Scholar",
+      "options": [
+        {
+          "value": "Aster",
+          "text": "Aster"
+        },
+        {
+          "value": "Dina",
+          "text": "Dina"
+        },
+        {
+          "value": "Mira",
+          "text": "Mira"
+        },
+        {
+          "value": "Iris",
+          "text": "Iris"
+        }
+      ],
+      "default": "Aster"
+    },
+    {
+      "element": "select",
+      "id": "desk",
+      "type": "select",
+      "label": "Desk",
+      "options": [
+        {
+          "value": "0",
+          "text": "North"
+        },
+        {
+          "value": "1",
+          "text": "East"
+        },
+        {
+          "value": "2",
+          "text": "South"
+        },
+        {
+          "value": "3",
+          "text": "West"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "assign",
+      "type": "button",
+      "label": "Seat scholar"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear selected desk"
+    }
+  ]
+}
