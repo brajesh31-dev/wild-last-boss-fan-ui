@@ -1,0 +1,7 @@
+{
+  "component": "atlas-itinerary",
+  "walkthrough": "Add Moon desk twice, add Tea nook, then remove last.",
+  "expected": "Duplicate rejected; total rises to 25 then back to 15 minutes.",
+  "boundary": "No station may occur twice; undo drops only latest.",
+  "sourceScenario": "../test.cjs"
+}
