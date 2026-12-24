@@ -1,0 +1,42 @@
+{
+  "component": "atlas-itinerary",
+  "controls": [
+    {
+      "element": "select",
+      "id": "stop",
+      "type": "select",
+      "label": "Station",
+      "options": [
+        {
+          "value": "Moon desk",
+          "text": "Moon desk"
+        },
+        {
+          "value": "Wing gallery",
+          "text": "Wing gallery"
+        },
+        {
+          "value": "Tea nook",
+          "text": "Tea nook"
+        },
+        {
+          "value": "Star prints",
+          "text": "Star prints"
+        }
+      ],
+      "default": "Moon desk"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add station"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Remove last"
+    }
+  ]
+}
