@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "reflection-ledger",
+  "title": "Reflection Ledger",
+  "category": "Study Hall",
+  "description": "Save dated fictional reflections, filter independently and export the full chronological list.",
+  "entrypoint": "index.html",
+  "script": "reflection-ledger.js",
+  "stylesheet": "reflection-ledger.css",
+  "artwork": "assets/reflection-ledger.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "date",
+      "type": "date",
+      "label": "Date",
+      "default": "2026-12-24"
+    },
+    {
+      "element": "textarea",
+      "id": "note",
+      "type": "textarea",
+      "label": "Note",
+      "default": "Quiet star reading.",
+      "maxlength": "150"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Save note"
+    },
+    {
+      "element": "input",
+      "id": "search",
+      "type": "search",
+      "label": "Search"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export journal"
+    }
+  ],
+  "modelSelectors": [
+    "#journal",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
