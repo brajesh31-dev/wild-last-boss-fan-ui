@@ -1,0 +1,7 @@
+{
+  "component": "celestial-folio-index",
+  "walkthrough": "Select Stars, lower Latest folio to 5, then search lyra.",
+  "expected": "One matching folio, Lyra note, remains.",
+  "boundary": "A search mismatch yields zero records without removing the underlying eight.",
+  "sourceScenario": "../test.cjs"
+}
