@@ -1,0 +1,10 @@
+{
+  "component": "moon-calligraphy",
+  "selectors": [
+    "#card",
+    "#letter",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The actual text writing-mode becomes vertical-rl with size 33."
+}
