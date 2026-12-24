@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-star-memory",
+  "version": "0.1.0",
+  "description": "Match four decorative motif pairs using native buttons and a move counter. Wrong pair remains until the next selection.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "star-memory.css",
+    "star-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "star-memory"
+  }
+}
