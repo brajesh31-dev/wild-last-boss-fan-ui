@@ -1,0 +1,10 @@
+{
+  "component": "manor-lending",
+  "selectors": [
+    "#stock",
+    "#ledger",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The second checkout is rejected and all six copies become available again."
+}
