@@ -1,0 +1,7 @@
+{
+  "component": "notice-atelier",
+  "walkthrough": "Pin initial note then Quiet archive, switch Roomy and remove latter.",
+  "expected": "Spacing becomes 18 pixels; note count drops from two to one.",
+  "boundary": "At three notes or empty fields, addition rejects without changing card list.",
+  "sourceScenario": "../test.cjs"
+}
