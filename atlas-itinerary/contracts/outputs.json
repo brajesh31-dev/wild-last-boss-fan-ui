@@ -1,0 +1,10 @@
+{
+  "component": "atlas-itinerary",
+  "selectors": [
+    "#route",
+    "#total",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Duplicate rejected; total rises to 25 then back to 15 minutes."
+}
