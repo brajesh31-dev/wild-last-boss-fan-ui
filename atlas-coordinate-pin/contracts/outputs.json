@@ -1,0 +1,9 @@
+{
+  "component": "atlas-coordinate-pin",
+  "selectors": [
+    "#grid-svg",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Marker moves to abstract (6, 8) at SVG x=130."
+}
