@@ -1,0 +1,7 @@
+{
+  "component": "atlas-bookmarks",
+  "walkthrough": "Add page 12 twice; change page to 2 and add, then remove page 2.",
+  "expected": "One ribbon remains and page 2 precedes page 12 while present.",
+  "boundary": "Blank labels, fractions, out-of-range and duplicate pages reject without adding.",
+  "sourceScenario": "../test.cjs"
+}
