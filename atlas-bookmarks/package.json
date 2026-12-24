@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-atlas-bookmarks",
+  "version": "0.1.0",
+  "description": "Create numbered paper ribbon bookmarks with labels; duplicate pages are rejected and results sorted numerically.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "atlas-bookmarks.css",
+    "atlas-bookmarks.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "atlas-bookmarks"
+  }
+}
