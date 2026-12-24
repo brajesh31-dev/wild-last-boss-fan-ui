@@ -1,0 +1,9 @@
+{
+  "component": "shelf-insignia",
+  "selectors": [
+    "#labels",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Invalid range clears previews; one label at LY-99 becomes valid."
+}
