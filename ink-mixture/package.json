@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-ink-mixture",
+  "version": "0.1.0",
+  "description": "Interpolate between two decorative RGB ink colors with variable blend ratio.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "ink-mixture.css",
+    "ink-mixture.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "ink-mixture"
+  }
+}
