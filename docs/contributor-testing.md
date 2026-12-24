@@ -33,7 +33,7 @@ The browser is a development-only verification tool. The app itself has no npm r
 
 A component test module exports `{name, run}` with an async run(page, downloadFile) function. The harness navigates to its standalone entrypoint, checks the primary image decode and horizontal overflow, collects page errors, runs the scenario, and produces a screenshot. Write the assertion to observe the state transition, not just button existence.
 
-For example, a meaningful validation test for Puzzle Calendar:
+For example, a meaningful validation test for Observatory Program:
 1. Click Add session with the initial time range.
 2. Fill a second activity title but leave the same interval.
 3. Click Add session again.
@@ -42,7 +42,7 @@ For example, a meaningful validation test for Puzzle Calendar:
 6. Change start and end to a non-overlapping range.
 7. Add and assert count two.
 
-This covers acceptance, rejection and subsequent valid operation. Clicking both buttons without checking the actual state would not prove the intended validator exists. The per-component [API reference](../puzzle-calendar/API.md) includes the exact executable scenario.
+This covers acceptance, rejection and subsequent valid operation. Clicking both buttons without checking the actual state would not prove the intended validator exists. The per-component [API reference](../observatory-program/API.md) includes the exact executable scenario.
 
 ### Native selector caution
 
