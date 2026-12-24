@@ -1,0 +1,10 @@
+{
+  "component": "paper-layer-stack",
+  "selectors": [
+    "#collage",
+    "#layers",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Moon remains front but opacity returns to 65%."
+}
