@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "star-catalogue",
+  "title": "Star Catalogue",
+  "category": "Celestial Studio",
+  "description": "Filter fictional star motif cards by icon family and rating, with a favorite-only toggle.",
+  "entrypoint": "index.html",
+  "script": "star-catalogue.js",
+  "stylesheet": "star-catalogue.css",
+  "artwork": "assets/star-catalogue.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "family",
+      "type": "select",
+      "label": "Family",
+      "options": [
+        {
+          "value": "All",
+          "text": "All"
+        },
+        {
+          "value": "Wing",
+          "text": "Wing"
+        },
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Star",
+          "text": "Star"
+        }
+      ],
+      "default": "All"
+    },
+    {
+      "element": "input",
+      "id": "rating",
+      "type": "range",
+      "label": "Minimum rating",
+      "default": "1",
+      "min": "1",
+      "max": "5"
+    },
+    {
+      "element": "input",
+      "id": "favorites",
+      "type": "checkbox"
+    }
+  ],
+  "modelSelectors": [
+    "#records",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
