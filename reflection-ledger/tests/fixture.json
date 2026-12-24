@@ -1,0 +1,7 @@
+{
+  "component": "reflection-ledger",
+  "walkthrough": "Save the initial reflection, search garden, then export.",
+  "expected": "Zero visible entries but one saved entry, present in the JSON export.",
+  "boundary": "Empty date or note is rejected; search never alters the data.",
+  "sourceScenario": "../test.cjs"
+}
