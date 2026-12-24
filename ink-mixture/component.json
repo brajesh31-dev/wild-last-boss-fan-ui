@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ink-mixture",
+  "title": "Ink Mixture",
+  "category": "Paper Atelier",
+  "description": "Interpolate between two decorative RGB ink colors with variable blend ratio.",
+  "entrypoint": "index.html",
+  "script": "ink-mixture.js",
+  "stylesheet": "ink-mixture.css",
+  "artwork": "assets/ink-mixture.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "color",
+      "label": "Ink A",
+      "default": "#7a5894"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "color",
+      "label": "Ink B",
+      "default": "#b88c44"
+    },
+    {
+      "element": "input",
+      "id": "mixing",
+      "type": "range",
+      "label": "Blend B",
+      "default": "50",
+      "min": "0",
+      "max": "100"
+    }
+  ],
+  "modelSelectors": [
+    "#mix",
+    "#code",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
