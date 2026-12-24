@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-manor-lending",
+  "version": "0.1.0",
+  "description": "Check out and return fictional celestial folios with individual copy capacities and an overdue-free sample ledger.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "manor-lending.css",
+    "manor-lending.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "manor-lending"
+  }
+}
