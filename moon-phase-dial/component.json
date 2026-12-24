@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "moon-phase-dial",
+  "title": "Moon Phase Dial",
+  "category": "Celestial Studio",
+  "description": "Select eight illustrative moon silhouettes and independently adjust decorative scale. This is a diagram of labels, not real date forecasting.",
+  "entrypoint": "index.html",
+  "script": "moon-phase-dial.js",
+  "stylesheet": "moon-phase-dial.css",
+  "artwork": "assets/moon-phase-dial.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "step",
+      "type": "range",
+      "label": "Phase",
+      "default": "0",
+      "min": "0",
+      "max": "7"
+    },
+    {
+      "element": "input",
+      "id": "scale",
+      "type": "range",
+      "label": "Scale",
+      "default": "75",
+      "min": "40",
+      "max": "100"
+    }
+  ],
+  "modelSelectors": [
+    "#phase",
+    "#name",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
