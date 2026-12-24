@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-reflection-ledger",
+  "version": "0.1.0",
+  "description": "Save dated fictional reflections, filter independently and export the full chronological list.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "reflection-ledger.css",
+    "reflection-ledger.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "reflection-ledger"
+  }
+}
