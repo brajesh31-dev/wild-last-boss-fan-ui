@@ -1,0 +1,7 @@
+{
+  "component": "night-garden-gradient",
+  "walkthrough": "Set 120 degrees and midpoint 70%; export CSS.",
+  "expected": "Summary and CSS export contain matching angle and midpoint.",
+  "boundary": "Stop stays between 10 and 90; color input sanitizes hex.",
+  "sourceScenario": "../test.cjs"
+}
