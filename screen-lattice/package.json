@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-screen-lattice",
+  "version": "0.1.0",
+  "description": "Design a decorative paper window lattice with horizontal and vertical divisions and frame width.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "screen-lattice.css",
+    "screen-lattice.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "screen-lattice"
+  }
+}
