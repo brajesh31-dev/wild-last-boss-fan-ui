@@ -1,0 +1,9 @@
+{
+  "component": "origami-star",
+  "selectors": [
+    "#star-svg",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The polygon has 16 alternating vertices and the summary updates."
+}
