@@ -1,0 +1,9 @@
+{
+  "component": "star-tile-repeat",
+  "selectors": [
+    "#mosaic",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The first tile is red and mirrored fourth tile references A."
+}
