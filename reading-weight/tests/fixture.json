@@ -1,0 +1,7 @@
+{
+  "component": "reading-weight",
+  "walkthrough": "Finish Short atlas and read 15 pages of Journal.",
+  "expected": "Thirty-five pages of the total one hundred are marked.",
+  "boundary": "Ranges keep progress between zero and each book length.",
+  "sourceScenario": "../test.cjs"
+}
