@@ -1,0 +1,10 @@
+{
+  "component": "ink-mixture",
+  "selectors": [
+    "#mix",
+    "#code",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Hex output is #404040, then #ffffff."
+}
