@@ -1,0 +1,60 @@
+name: Publish verified code-only GitHub Release
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type release-code-only to create a code-only release at the verified main commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: wild-last-boss-code-only-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'release-code-only'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify original source contracts, security and locked runtime
+        run: |
+          node tools/verify-contracts.cjs
+          node tools/verify-doc-links.cjs
+          node tools/verify-security.cjs
+          npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Verify original source and all exact code-only release archives
+        run: |
+          set -euo pipefail
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/verify-all.cjs
+          node tools/test-examples.cjs
+          bash tools/verify-pack.sh
+          node tools/prepare-code-archives.cjs "$RUNNER_TEMP/wild-last-boss-release"
+          COMPONENT_ROOT="$RUNNER_TEMP/wild-last-boss-release/staged" GALLERY_ROOT="$RUNNER_TEMP/wild-last-boss-release/staged" node tools/verify-all.cjs
+          EXAMPLE_ROOT="$RUNNER_TEMP/wild-last-boss-release/staged" node tools/test-examples.cjs
+      - name: Create release with verified code-only attachments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION="$(node -p 'require("./package.json").version')"
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; no overwrite."
+            exit 1
+          fi
+          cd "$RUNNER_TEMP/wild-last-boss-release/archives"
+          sha256sum -c SHA256SUMS
+          cd "$GITHUB_WORKSPACE"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "Wild Last Boss Fan UI $TAG (code-only attachments)" --target "$GITHUB_SHA" --notes-file CHANGELOG.md "$RUNNER_TEMP/wild-last-boss-release/archives/"*.tgz "$RUNNER_TEMP/wild-last-boss-release/archives/SHA256SUMS" "$RUNNER_TEMP/wild-last-boss-release/archives/packages.json"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,url,assets > "$RUNNER_TEMP/wild-last-boss-release/published.json"
+          node -e 'const a=require("node:assert/strict"),r=require(process.argv[1]),m=require(process.argv[2]);a.deepEqual(r.assets.map(x=>x.name).sort(),[...m.map(x=>x.filename),"SHA256SUMS","packages.json"].sort());console.log("Verified release assets:",r.assets.length,r.url)' "$RUNNER_TEMP/wild-last-boss-release/published.json" "$RUNNER_TEMP/wild-last-boss-release/archives/packages.json"
