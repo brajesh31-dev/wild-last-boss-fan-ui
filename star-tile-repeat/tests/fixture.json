@@ -1,0 +1,7 @@
+{
+  "component": "star-tile-repeat",
+  "walkthrough": "Paint master A red and switch Mirror.",
+  "expected": "The first tile is red and mirrored fourth tile references A.",
+  "boundary": "Changing pattern does not change the four master colors.",
+  "sourceScenario": "../test.cjs"
+}
