@@ -1,0 +1,7 @@
+{
+  "component": "atlas-coordinate-pin",
+  "walkthrough": "Set column 4 and row 8; mirror x.",
+  "expected": "Marker moves to abstract (6, 8) at SVG x=130.",
+  "boundary": "Mirroring twice returns the initial column; grid is not geography.",
+  "sourceScenario": "../test.cjs"
+}
