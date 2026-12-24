@@ -1,0 +1,32 @@
+{
+  "component": "screen-lattice",
+  "controls": [
+    {
+      "element": "input",
+      "id": "rows",
+      "type": "range",
+      "label": "Rows",
+      "default": "4",
+      "min": "2",
+      "max": "8"
+    },
+    {
+      "element": "input",
+      "id": "cols",
+      "type": "range",
+      "label": "Columns",
+      "default": "5",
+      "min": "2",
+      "max": "8"
+    },
+    {
+      "element": "input",
+      "id": "frame",
+      "type": "range",
+      "label": "Frame",
+      "default": "3",
+      "min": "1",
+      "max": "10"
+    }
+  ]
+}
