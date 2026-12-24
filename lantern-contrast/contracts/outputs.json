@@ -1,0 +1,10 @@
+{
+  "component": "lantern-contrast",
+  "selectors": [
+    "#lantern",
+    "#ratio",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "The ratio is 21.00:1 for opposite extremes and 1.00:1 for identical colors."
+}
