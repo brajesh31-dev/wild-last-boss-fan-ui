@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "origami-star",
+  "title": "Origami Star",
+  "category": "Night Garden",
+  "description": "Explore a purely decorative symmetric star silhouette with point count, inner radius and rotation controls.",
+  "entrypoint": "index.html",
+  "script": "origami-star.js",
+  "stylesheet": "origami-star.css",
+  "artwork": "assets/origami-star.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "points",
+      "type": "range",
+      "label": "Points",
+      "default": "5",
+      "min": "3",
+      "max": "12"
+    },
+    {
+      "element": "input",
+      "id": "inner",
+      "type": "range",
+      "label": "Inner radius",
+      "default": "42",
+      "min": "15",
+      "max": "85"
+    },
+    {
+      "element": "input",
+      "id": "rotate",
+      "type": "range",
+      "label": "Rotation",
+      "default": "0",
+      "min": "0",
+      "max": "180"
+    }
+  ],
+  "modelSelectors": [
+    "#star-svg",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
