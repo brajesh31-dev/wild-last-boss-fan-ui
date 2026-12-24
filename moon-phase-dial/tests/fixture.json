@@ -1,6 +1,6 @@
 {
   "component": "moon-phase-dial",
-  "walkthrough": "Select step 4 and scale 90.",
+  "walkthrough": "Select step 4 and scale 90. Inspect the named live model and verify the expected summary before resetting.",
   "expected": "Full is displayed and circle radius equals 90.",
   "boundary": "This is decorative art, never an astronomical ephemeris or real date estimate.",
   "sourceScenario": "../test.cjs"
