@@ -34,25 +34,24 @@ The browser is a development-only verification tool. The app itself has no npm r
 A component test module exports `{name, run}` with an async run(page, downloadFile) function. The harness navigates to its standalone entrypoint, checks the primary image decode and horizontal overflow, collects page errors, runs the scenario, and produces a screenshot. Write the assertion to observe the state transition, not just button existence.
 
 For example, a meaningful validation test for Observatory Program:
-1. Click Add session with the initial time range.
-2. Fill a second activity title but leave the same interval.
-3. Click Add session again.
-4. Assert that #status contains the overlap rejection.
-5. Assert that the session count remains one.
-6. Change start and end to a non-overlapping range.
-7. Add and assert count two.
+1. Schedule the initial two-slot window at 18:00.
+2. Change the start to 18:15 and attempt the overlapping window.
+3. Assert that the overlap rejection preserves the initial slots.
+4. Set the start to 18:30 and schedule the second two-slot window.
+5. Assert that four slots are occupied.
+6. Clear the program and verify availability returns.
 
 This covers acceptance, rejection and subsequent valid operation. Clicking both buttons without checking the actual state would not prove the intended validator exists. The per-component [API reference](../observatory-program/API.md) includes the exact executable scenario.
 
 ### Native selector caution
 
-Use getByRole/getByLabel where a stable accessible name exists. Static form IDs are defined in component.json. A native select's displayed label can differ from its actual value; use `selectOption({value:'2'})` if an option label could also be interpreted as another value. This distinction was observed during development of a desk-position test. Do not treat a failed test selector as a reason to bypass testing; inspect the actual inputValue and model state, then correct the assertion or fix the implementation.
+Use getByRole/getByLabel where a stable accessible name exists. Static form IDs are defined in component.json. A native select's displayed label can differ from its actual value; use `selectOption({value:'2'})` if an option label could also be interpreted as another value. This distinction was observed during development of a native selection test. Do not treat a failed test selector as a reason to bypass testing; inspect the actual inputValue and model state, then correct the assertion or fix the implementation.
 
 Dynamic buttons may rebuild the model. Use locators that resolve the new elements rather than holding a stale DOM element handle. If a tile name changes from unknown to yes, target the new accessible name after cycling.
 
 ### Inspect actual downloads
 
-Several demos provide local JSON exports using a Blob URL. The test harness's downloadFile helper expects a button accessible name and an output filename. It waits for the actual browser download, checks suggestedFilename and reads the file. Assert the parsed JSON contents, including whether the export is full data or filtered display. For example, Reading Journal exports all entries even when its search returns zero visible rows.
+Several demos provide local JSON exports using a Blob URL. The test harness's downloadFile helper expects a button accessible name and an output filename. It waits for the actual browser download, checks suggestedFilename and reads the file. Assert the parsed JSON contents, including whether the export is full data or filtered display. For example, Reflection Ledger exports all entries even when its search returns zero visible rows.
 
 Do not assert that clicking Export is sufficient. It could create the wrong filename, incorrect content or no download at all. The gallery search test similarly opens the real iframe and changes a control inside it rather than counting static cards alone.
 
