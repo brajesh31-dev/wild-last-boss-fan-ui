@@ -1,0 +1,7 @@
+{
+  "component": "constellation-curator",
+  "walkthrough": "Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo.",
+  "expected": "The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo.",
+  "boundary": "An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments.",
+  "sourceScenario": "../test.cjs"
+}
