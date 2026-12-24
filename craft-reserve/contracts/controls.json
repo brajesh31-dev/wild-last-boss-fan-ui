@@ -1,0 +1,47 @@
+{
+  "component": "craft-reserve",
+  "controls": [
+    {
+      "element": "select",
+      "id": "stock",
+      "type": "select",
+      "label": "Stock",
+      "options": [
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Ribbon",
+          "text": "Ribbon"
+        },
+        {
+          "value": "Stamps",
+          "text": "Stamps"
+        }
+      ],
+      "default": "Paper"
+    },
+    {
+      "element": "input",
+      "id": "qty",
+      "type": "number",
+      "label": "Quantity",
+      "default": "2",
+      "min": "1",
+      "max": "12"
+    },
+    {
+      "element": "button",
+      "id": "reserve",
+      "type": "button",
+      "label": "Reserve"
+    },
+    {
+      "element": "button",
+      "id": "release",
+      "type": "button",
+      "label": "Release"
+    }
+  ]
+}
