@@ -1,6 +1,6 @@
 {
   "component": "folio-sorter",
-  "walkthrough": "Sort by Age and reverse.",
+  "walkthrough": "Sort by Age and reverse. Inspect the named live model and verify the expected summary before resetting.",
   "expected": "Vela leads ascending; Lyra leads descending; Amber and Draco tie stably.",
   "boundary": "Equal sort keys keep original order; reversing affects the comparison, not ties.",
   "sourceScenario": "../test.cjs"
