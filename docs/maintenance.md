@@ -4,7 +4,7 @@ This repository prioritizes genuine independent interactions, explicit file-leve
 
 ## Routine checks
 
-The read-only security workflow runs on a scheduled basis and can be triggered manually. It checks the source dependency policy and the advisory status of the locked browser-test runtime. The repository configuration disables scheduled Dependabot version-update PRs for both configured ecosystems, preserving the user's main-only rule. The zero limit does not control separate security-update PRs; account settings must retain alerts while keeping automatic security PR creation off when maintaining strictly one branch. Actual advisory fixes should be reviewed and made as substantive file changes on main.
+The read-only security workflow runs on a scheduled basis and can be triggered manually. It checks the source dependency policy and the advisory status of the locked browser-test runtime. Retain dependency alerts and automatic security updates; there is no project configuration suppressing Dependabot pull requests. Ordinary owner work uses the sole permanent main branch, without manually generating extra branches. If the service opens a real dependency or security-update pull request, investigate and test that fix rather than disabling protection. Review substantive changes and integrate them after owner review, then remove any temporary service branch only once it is no longer needed and safe to remove.
 
 Static checks are useful on every meaningful code change:
 - Verify the component contract and declared files.
@@ -18,7 +18,7 @@ A read-only audit result of zero vulnerabilities is point-in-time evidence, not 
 
 ## Updating a component
 
-Start with the component README, USAGE and API reference. For example, if the behavior of the cafe-ticket-queue changes, the queue's JS owns the waiting array, completed stack and counter. Changing priority semantics requires tests for ordering, completion and undo. It also requires updating the documentation and contract if controls or data fields change. A CSS-only visual correction should not modify unrelated logic.
+Start with the component README, USAGE and API reference. For example, if the behavior of the constellation-curator changes, its JS owns the five-slot assignment array, selected archivist, direction and cloned undo history. Changing the uniqueness constraint requires tests for rejected duplicates, completion and undo. It also requires updating the documentation and contract if controls or data fields change. A CSS-only visual correction should not modify unrelated logic.
 
 One genuine file per commit means:
 1. Update the relevant JS, HTML or CSS file and commit that path with a descriptive message.
@@ -46,7 +46,7 @@ Removing a component is potentially consequential for existing links and package
 
 ## Art and source-rights maintenance
 
-Keep original generated fan-inspired images and their rights notices. Do not add official screenshots, logos, copyrighted frames or recordings. If refreshing illustration, ensure the output matches the intended scene and is genuinely distinct. Verify SHA256 uniqueness and image decoding. The hero asset's five-column sprite arrangement must remain aligned with readers. Other visuals often use decorative CSS background images; changes can affect cropping or shape. Inspect actual screenshots after replacing art.
+Keep original generated fan-inspired images and their rights notices. Do not add official screenshots, logos, copyrighted frames or recordings. If refreshing illustration, ensure the output matches the intended scene and is genuinely distinct. Verify SHA256 uniqueness and image decoding. The hero asset's five-column sprite arrangement must remain aligned with archivists. Other visuals often use decorative CSS background images; changes can affect cropping or shape. Inspect actual screenshots after replacing art.
 
 Code-only release staging uses neutral SVG placeholders and avoids original image bytes. If a new image extension is introduced, update release validation to exclude it and test the code-only app. Do not claim MIT transfers rights to fan imagery or anime IP.
 
@@ -62,7 +62,7 @@ When a run fails, record the exact failure and environment. A failed offline ins
 
 For the Pages result, verify the final run and gallery at the intended SHA, including actual interaction. For registry publication, verify names/version/integrity. For a release, verify explicit attachments and release tag. Report completed and pending items separately. Keep exact status truthful; a local successful archive is not a public registry package.
 
-See Troubleshooting, Security threat model and Contributor testing.
+See [security threat model](threat-model.md) and [contributor testing](contributor-testing.md).
 
 
 ## Atlas-specific application
