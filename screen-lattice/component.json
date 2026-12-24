@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "screen-lattice",
+  "title": "Screen Lattice",
+  "category": "Paper Atelier",
+  "description": "Design a decorative paper window lattice with horizontal and vertical divisions and frame width.",
+  "entrypoint": "index.html",
+  "script": "screen-lattice.js",
+  "stylesheet": "screen-lattice.css",
+  "artwork": "assets/screen-lattice.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "rows",
+      "type": "range",
+      "label": "Rows",
+      "default": "4",
+      "min": "2",
+      "max": "8"
+    },
+    {
+      "element": "input",
+      "id": "cols",
+      "type": "range",
+      "label": "Columns",
+      "default": "5",
+      "min": "2",
+      "max": "8"
+    },
+    {
+      "element": "input",
+      "id": "frame",
+      "type": "range",
+      "label": "Frame",
+      "default": "3",
+      "min": "1",
+      "max": "10"
+    }
+  ],
+  "modelSelectors": [
+    "#lattice",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
