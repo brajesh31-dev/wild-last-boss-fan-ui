@@ -1,0 +1,10 @@
+{
+  "component": "reading-weight",
+  "selectors": [
+    "#progress",
+    "#meter",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Thirty-five pages of the total one hundred are marked."
+}
