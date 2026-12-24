@@ -1,0 +1,11 @@
+{
+  "component": "atlas-exhibit-poster",
+  "selectors": [
+    "#poster",
+    "#date-out",
+    "#title-out",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Preview title updates and summary reads TEAL · LANDSCAPE."
+}
