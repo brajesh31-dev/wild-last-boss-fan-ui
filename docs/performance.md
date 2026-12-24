@@ -13,7 +13,7 @@ Individual standalone panels have no gallery dependency. Serving a single compon
 ## Rendering cost and bounded models
 
 The components redraw small DOM sections using replaceChildren and native elements. This allows a straightforward implementation and avoids a framework runtime, but rebuilding a subtree has a cost and can affect focus. The shipped data sets are intentionally small:
-- 5 reader assignments for the hero;
+- 5 archivist assignments for the hero;
 - 9 cells in Logic Grid;
 - 16 cells in Tile Mosaic;
 - 8 memory cards;
@@ -23,7 +23,7 @@ The components redraw small DOM sections using replaceChildren and native elemen
 
 This is appropriate for local demonstrations. It does not imply the same approach will scale efficiently to tens of thousands of rows or a complex shared state application. If expanding a model, measure the update cost and memory usage; consider incremental keyed rendering instead of replacing the whole subtree. Preserve keyboard focus when elements are recreated.
 
-Several controls allow adding notes, receipts, queue tickets or history snapshots. The implementations do not impose a global lifetime memory limit. For the intended small fictional session this is manageable, but an unbounded long-running session could grow. A production adaptation should specify data constraints, expiration or persistence and appropriate security handling. Do not advertise durable storage or large-data performance based on these demos.
+Several controls allow adding reflections, fixture rows or undo snapshots. The implementations do not impose a global lifetime memory limit. For the intended small fictional session this is manageable, but an unbounded long-running session could grow. A production adaptation should specify data constraints, expiration or persistence and appropriate security handling. Do not advertise durable storage or large-data performance based on these demos.
 
 ## Responsive design strategy
 
