@@ -1,0 +1,9 @@
+{
+  "component": "screen-lattice",
+  "selectors": [
+    "#lattice",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "18 panes and seven internal lines."
+}
