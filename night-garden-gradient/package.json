@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-night-garden-gradient",
+  "version": "0.1.0",
+  "description": "Preview a three-stop decorative gradient using personal colors, angle and movable midpoint.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "night-garden-gradient.css",
+    "night-garden-gradient.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "night-garden-gradient"
+  }
+}
