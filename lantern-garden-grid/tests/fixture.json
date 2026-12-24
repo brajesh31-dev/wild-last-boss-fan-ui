@@ -1,0 +1,7 @@
+{
+  "component": "lantern-garden-grid",
+  "walkthrough": "Place Violet at cell 1, attempt same at cell 2, then switch Gold and place it. Remove cell 1.",
+  "expected": "Different neighbor colors are accepted; removal decreases count.",
+  "boundary": "Only orthogonal in-row/column neighbors count; occupied click removes rather than overwrites.",
+  "sourceScenario": "../test.cjs"
+}
