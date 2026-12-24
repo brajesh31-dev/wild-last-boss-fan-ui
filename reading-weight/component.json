@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "reading-weight",
+  "title": "Reading Weight",
+  "category": "Study Hall",
+  "description": "Track three fictional readings by completed pages and calculate a weighted total rather than average percentages.",
+  "entrypoint": "index.html",
+  "script": "reading-weight.js",
+  "stylesheet": "reading-weight.css",
+  "artwork": "assets/reading-weight.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "range",
+      "label": "Short atlas",
+      "default": "0",
+      "min": "0",
+      "max": "20"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "range",
+      "label": "Journal",
+      "default": "0",
+      "min": "0",
+      "max": "30"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "range",
+      "label": "Manor folio",
+      "default": "0",
+      "min": "0",
+      "max": "50"
+    }
+  ],
+  "modelSelectors": [
+    "#progress",
+    "#meter",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
