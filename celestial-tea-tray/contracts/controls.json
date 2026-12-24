@@ -1,0 +1,32 @@
+{
+  "component": "celestial-tea-tray",
+  "controls": [
+    {
+      "element": "select",
+      "id": "token",
+      "type": "select",
+      "label": "Token",
+      "options": [
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Star",
+          "text": "Star"
+        },
+        {
+          "value": "Cloud",
+          "text": "Cloud"
+        }
+      ],
+      "default": "Moon"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear tray"
+    }
+  ]
+}
