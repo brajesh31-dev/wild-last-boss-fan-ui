@@ -1,0 +1,9 @@
+{
+  "component": "star-catalogue",
+  "selectors": [
+    "#records",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "One motif then zero after unfavorite."
+}
