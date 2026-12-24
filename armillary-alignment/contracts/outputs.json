@@ -1,0 +1,9 @@
+{
+  "component": "armillary-alignment",
+  "selectors": [
+    "#rings",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Three rings match target tolerance."
+}
