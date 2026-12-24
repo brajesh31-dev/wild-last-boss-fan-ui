@@ -1,0 +1,28 @@
+{
+  "component": "ink-mixture",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "color",
+      "label": "Ink A",
+      "default": "#7a5894"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "color",
+      "label": "Ink B",
+      "default": "#b88c44"
+    },
+    {
+      "element": "input",
+      "id": "mixing",
+      "type": "range",
+      "label": "Blend B",
+      "default": "50",
+      "min": "0",
+      "max": "100"
+    }
+  ]
+}
