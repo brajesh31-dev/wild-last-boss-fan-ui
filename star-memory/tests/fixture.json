@@ -1,0 +1,7 @@
+{
+  "component": "star-memory",
+  "walkthrough": "Reveal first and sixth cards; reset.",
+  "expected": "One correct pair and one move, then zero.",
+  "boundary": "Wrong pairs remain displayed until next click; matched cards are disabled.",
+  "sourceScenario": "../test.cjs"
+}
