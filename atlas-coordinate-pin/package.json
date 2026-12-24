@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-atlas-coordinate-pin",
+  "version": "0.1.0",
+  "description": "Place a decorative coordinate marker on a bounded paper grid and mirror its x position.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "atlas-coordinate-pin.css",
+    "atlas-coordinate-pin.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "atlas-coordinate-pin"
+  }
+}
