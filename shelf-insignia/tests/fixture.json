@@ -1,0 +1,7 @@
+{
+  "component": "shelf-insignia",
+  "walkthrough": "Set start 12, then 99 with four labels, then count one.",
+  "expected": "Invalid range clears previews; one label at LY-99 becomes valid.",
+  "boundary": "Ranges exceeding two-digit numbering reject; blank prefixes do not generate labels.",
+  "sourceScenario": "../test.cjs"
+}
