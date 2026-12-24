@@ -1,0 +1,11 @@
+{
+  "component": "star-memory",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset puzzle"
+    }
+  ]
+}
