@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "lantern-contrast",
+  "title": "Lantern Contrast",
+  "category": "Night Garden",
+  "description": "Compare two decorative lantern colors using relative luminance and show a contrast ratio preview.",
+  "entrypoint": "index.html",
+  "script": "lantern-contrast.js",
+  "stylesheet": "lantern-contrast.css",
+  "artwork": "assets/lantern-contrast.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "paper",
+      "type": "color",
+      "label": "Paper",
+      "default": "#f8efda"
+    },
+    {
+      "element": "input",
+      "id": "ink",
+      "type": "color",
+      "label": "Ink",
+      "default": "#34264c"
+    },
+    {
+      "element": "button",
+      "id": "swap",
+      "type": "button",
+      "label": "Swap inks"
+    }
+  ],
+  "modelSelectors": [
+    "#lantern",
+    "#ratio",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
