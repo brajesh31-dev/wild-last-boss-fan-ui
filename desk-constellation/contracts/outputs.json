@@ -1,0 +1,9 @@
+{
+  "component": "desk-constellation",
+  "selectors": [
+    "#desk-grid",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Two scholars remain seated, North becomes empty."
+}
