@@ -1,0 +1,9 @@
+{
+  "component": "celestial-folio-index",
+  "selectors": [
+    "#records",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "One matching folio, Lyra note, remains."
+}
