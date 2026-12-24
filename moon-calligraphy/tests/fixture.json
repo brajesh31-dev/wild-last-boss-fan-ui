@@ -1,0 +1,7 @@
+{
+  "component": "moon-calligraphy",
+  "walkthrough": "Switch vertical and set size 33.",
+  "expected": "The actual text writing-mode becomes vertical-rl with size 33.",
+  "boundary": "Empty text stays empty; native slider constrains font size.",
+  "sourceScenario": "../test.cjs"
+}
