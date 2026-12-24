@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-lantern-garden-grid",
+  "version": "0.1.0",
+  "description": "Arrange lantern markers on a decorative 3\u00d73 grid with a no-adjacent-identical-color rule and clear/remove interaction.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "lantern-garden-grid.css",
+    "lantern-garden-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "lantern-garden-grid"
+  }
+}
