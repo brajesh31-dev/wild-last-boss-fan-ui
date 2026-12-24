@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-celestial-folio-index",
+  "version": "0.1.0",
+  "description": "Filter eight imaginary sky folios by section, query and a maximum folio number with simultaneous constraints.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "celestial-folio-index.css",
+    "celestial-folio-index.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "celestial-folio-index"
+  }
+}
