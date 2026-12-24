@@ -1,0 +1,7 @@
+{
+  "component": "constellation-tags",
+  "walkthrough": "Toggle Moon, Comet and Garden then attempt Window; export and toggle Moon off.",
+  "expected": "Only three unique tags are saved; removing Moon leaves two.",
+  "boundary": "Fourth selection leaves set unchanged; toggling a selected tag removes it.",
+  "sourceScenario": "../test.cjs"
+}
