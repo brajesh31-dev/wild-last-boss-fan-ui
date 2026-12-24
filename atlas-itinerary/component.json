@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-itinerary",
+  "title": "Atlas Itinerary",
+  "category": "Celestial Studio",
+  "description": "Compose a decorative indoor reading itinerary from unique imaginary stations and calculate total minutes.",
+  "entrypoint": "index.html",
+  "script": "atlas-itinerary.js",
+  "stylesheet": "atlas-itinerary.css",
+  "artwork": "assets/atlas-itinerary.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "stop",
+      "type": "select",
+      "label": "Station",
+      "options": [
+        {
+          "value": "Moon desk",
+          "text": "Moon desk"
+        },
+        {
+          "value": "Wing gallery",
+          "text": "Wing gallery"
+        },
+        {
+          "value": "Tea nook",
+          "text": "Tea nook"
+        },
+        {
+          "value": "Star prints",
+          "text": "Star prints"
+        }
+      ],
+      "default": "Moon desk"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add station"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Remove last"
+    }
+  ],
+  "modelSelectors": [
+    "#route",
+    "#total",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
