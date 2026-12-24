@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/wild-last-boss-star-tile-repeat",
   "version": "0.1.0",
-  "description": "Paint four master tile colors and mirror the pattern over a 4\u00d74 decorative mosaic with an alternate rotation mode.",
+  "description": "Paint four master tile colors and mirror the pattern over a 4×4 decorative mosaic with an alternate rotation mode.",
   "license": "MIT",
   "private": true,
   "files": [
@@ -14,7 +14,13 @@
     "component.json",
     "USAGE.md",
     "example.html",
-    "test.cjs"
+    "test.cjs",
+    "API.md",
+    "docs",
+    "contracts",
+    "types",
+    "design",
+    "tests"
   ],
   "repository": {
     "type": "git",
