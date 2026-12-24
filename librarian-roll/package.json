@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-librarian-roll",
+  "version": "0.1.0",
+  "description": "Toggle imaginary librarians through present/late/absent states and compute separate counts.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "librarian-roll.css",
+    "librarian-roll.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "librarian-roll"
+  }
+}
