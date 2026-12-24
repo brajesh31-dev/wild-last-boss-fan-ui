@@ -14,7 +14,13 @@
     "component.json",
     "USAGE.md",
     "example.html",
-    "test.cjs"
+    "test.cjs",
+    "API.md",
+    "docs",
+    "contracts",
+    "types",
+    "design",
+    "tests"
   ],
   "repository": {
     "type": "git",
