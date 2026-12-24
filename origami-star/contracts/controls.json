@@ -1,0 +1,32 @@
+{
+  "component": "origami-star",
+  "controls": [
+    {
+      "element": "input",
+      "id": "points",
+      "type": "range",
+      "label": "Points",
+      "default": "5",
+      "min": "3",
+      "max": "12"
+    },
+    {
+      "element": "input",
+      "id": "inner",
+      "type": "range",
+      "label": "Inner radius",
+      "default": "42",
+      "min": "15",
+      "max": "85"
+    },
+    {
+      "element": "input",
+      "id": "rotate",
+      "type": "range",
+      "label": "Rotation",
+      "default": "0",
+      "min": "0",
+      "max": "180"
+    }
+  ]
+}
