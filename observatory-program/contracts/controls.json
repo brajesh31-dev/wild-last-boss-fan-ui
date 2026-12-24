@@ -1,0 +1,72 @@
+{
+  "component": "observatory-program",
+  "controls": [
+    {
+      "element": "select",
+      "id": "activity",
+      "type": "select",
+      "label": "Activity",
+      "options": [
+        {
+          "value": "Star prints",
+          "text": "Star prints"
+        },
+        {
+          "value": "Tea break",
+          "text": "Tea break"
+        },
+        {
+          "value": "Atlas reading",
+          "text": "Atlas reading"
+        }
+      ],
+      "default": "Star prints"
+    },
+    {
+      "element": "select",
+      "id": "start",
+      "type": "select",
+      "label": "Start",
+      "options": [
+        {
+          "value": "0",
+          "text": "18:00"
+        },
+        {
+          "value": "1",
+          "text": "18:15"
+        },
+        {
+          "value": "2",
+          "text": "18:30"
+        },
+        {
+          "value": "3",
+          "text": "18:45"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "input",
+      "id": "length",
+      "type": "number",
+      "label": "Slots",
+      "default": "2",
+      "min": "1",
+      "max": "4"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Schedule"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear"
+    }
+  ]
+}
