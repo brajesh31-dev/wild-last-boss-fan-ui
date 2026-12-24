@@ -1,27 +1,46 @@
-# Reading Weight: embedding and interaction contract
+# Reading Weight — actual usage
 
-Track three fictional readings by completed pages and calculate a weighted total rather than average percentages.
+Combine uneven book lengths into a meaningful page-weighted total.
 
-## Run independently
+## Walkthrough
 
-Open [the standalone page](index.html) in a modern browser, or use the [executable embedding example](example.html). No JavaScript framework or network dependency is required. Files must remain together so the accompanying illustration and stylesheet resolve locally.
+Open [index.html](index.html). Finish Short atlas and read 15 pages of Journal.
 
-## Actual controls
+**Expected result:** Thirty-five pages of the total one hundred are marked.
 
-- Short atlas (input, `#a`); range 0–20; default 0.
-- Journal (input, `#b`); range 0–30; default 0.
-- Manor folio (input, `#c`); range 0–50; default 0.
+This is the actual local state reflected in the model, not a decorative screenshot. Reload the document to reset the sample. Input may stay local to the page or be explicitly exported by a visible local download control; do not infer persistence across refresh.
 
-## Observable state
 
-The demo writes to `#progress`, `#meter` and reports its summary in `#summary`. The `#status` region provides operation feedback when applicable. Interactive state exists only for the current page session unless the component explicitly offers a local export. Reloading resets the demonstration.
+## Native input and action reference
 
-## Keyboard and responsive use
+| Control | Native element | Initial / options |
+|---|---|---|
+| `#a` | input | 0  |
+| `#b` | input | 0  |
+| `#c` | input | 0  |
 
-Use Tab to reach native controls, Enter or Space for buttons, and arrow keys for native selection or range controls. The original illustration is not a substitute for the interaction. The browser suite checks 930, 390 and 320 CSS-pixel widths, including reduced motion at 320, and exercises actual component state.
+The control table enumerates the inputs declared in the standalone HTML; dynamic buttons in the live model are explained by its state and scenario guide. Use the exact option value when testing rather than a guessed text label. Buttons, selects, ranges and number inputs use native browser focus semantics.
 
-## Test
+## Validating the interaction
 
-The [executable scenario](test.cjs) exports an async Playwright test; the umbrella runner executes this scenario against this component at all three widths. The [machine-readable manifest](component.json) lists the actual DOM contract. Run `TEST_ONLY=reading-weight node tools/test-components.cjs` from the umbrella checkout with the documented Playwright runtime.
+Ranges keep progress between zero and each book length.
 
-Code-only MIT; original fan illustration and anime IP are excluded. No external action or real navigation.
+After a rejected operation, inspect the visible feedback when available and compare the displayed model to the expected unchanged state. The component summary and status have separate purposes: the summary reports a current model metric, while the status can announce a validation outcome or successful operation. Neither is a substitute for examining the affected row, graphic or control.
+
+## Repeatable test
+
+Use the [scenario module](test.cjs) through the umbrella browser suite; include only this component with `TEST_ONLY=reading-weight`. Browser regression runs at 930, 390 and 320 CSS pixels, with reduced motion in the narrowest test. Keep the browser at a known fresh state for each regression rather than relying on previous edits.
+
+### Install and embed
+
+From the component folder, use a local, explicitly offline archive:
+
+```sh
+npm pack --offline --ignore-scripts --no-audit --no-fund
+npm install --offline --ignore-scripts /path/to/brajesh31-dev-wild-last-boss-reading-weight-0.1.0.tgz
+```
+
+The illustrated package is private to prevent accidental upload. A separate code-only edition is staged with neutral art. After successful owner publication, the GitHub Packages install target is `@brajesh31-dev/wild-last-boss-reading-weight-code@0.1.0` with `--registry=https://npm.pkg.github.com`; it requires GitHub package access. The public npm registry is never used.
+
+To embed the actual independent control, use the tested [embedding example](example.html) from a local static server. An iframe with a descriptive title isolates each component's DOM IDs. The standalone page does not need the gallery. Preserve sibling HTML/CSS/JS and assets relative paths; do not use remote font scripts or external calls.
+
