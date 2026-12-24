@@ -1,0 +1,7 @@
+{
+  "component": "manor-lending",
+  "walkthrough": "Lend Lyra atlas twice, then return once.",
+  "expected": "The second checkout is rejected and all six copies become available again.",
+  "boundary": "Return is rejected at full capacity; checkout rejected at zero stock.",
+  "sourceScenario": "../test.cjs"
+}
