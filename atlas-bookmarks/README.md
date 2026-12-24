@@ -1,7 +1,40 @@
 # Atlas Bookmarks
 
+<img src="assets/atlas-bookmarks.webp" alt="Original unofficial illustration for Atlas Bookmarks" width="460">
+
+**Archive Desk · Independent native browser UI · version 0.1.0**
+
 Create numbered paper ribbon bookmarks with labels; duplicate pages are rejected and results sorted numerically.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional peaceful atlas only.
+Organize sample reading destinations without duplicate pages.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-wild-last-boss-atlas-bookmarks-0.1.0.tgz`.
+## Walkthrough
+
+Open [index.html](index.html). Add page 12 twice; change page to 2 and add, then remove page 2.
+
+**Expected result:** One ribbon remains and page 2 precedes page 12 while present.
+
+This is the actual local state reflected in the model, not a decorative screenshot. Reload the document to reset the sample. Input may stay local to the page or be explicitly exported by a visible local download control; do not infer persistence across refresh.
+
+### Install and embed
+
+From the component folder, use a local, explicitly offline archive:
+
+```sh
+npm pack --offline --ignore-scripts --no-audit --no-fund
+npm install --offline --ignore-scripts /path/to/brajesh31-dev-wild-last-boss-atlas-bookmarks-0.1.0.tgz
+```
+
+The illustrated package is private to prevent accidental upload. A separate code-only edition is staged with neutral art. After successful owner publication, the GitHub Packages install target is `@brajesh31-dev/wild-last-boss-atlas-bookmarks-code@0.1.0` with `--registry=https://npm.pkg.github.com`; it requires GitHub package access. The public npm registry is never used.
+
+To embed the actual independent control, use the tested [embedding example](example.html) from a local static server. An iframe with a descriptive title isolates each component's DOM IDs. The standalone page does not need the gallery. Preserve sibling HTML/CSS/JS and assets relative paths; do not use remote font scripts or external calls.
+## Developer guides
+
+- [Detailed usage](USAGE.md) and [API/QA guide](API.md) explain visible commands and state.
+- [State model](docs/state.md), [integration](docs/integration.md), [accessibility](docs/accessibility.md) and [troubleshooting](docs/troubleshooting.md).
+- [Design customization](docs/design.md), [review checklist](docs/qa.md) and [example guide](docs/example.md).
+- [Machine-readable contract](component.json), [control contract](contracts/controls.json), [output contract](contracts/outputs.json), [browser scenario](test.cjs).
+
+## License
+
+The software-only MIT grant does not relicense anime names, fan illustrations or underlying intellectual property. See [LICENSE](LICENSE). The illustrated experience is unofficial and peaceful, with fictional records and decorative diagrams.
