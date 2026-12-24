@@ -1,0 +1,32 @@
+{
+  "component": "lantern-garden-grid",
+  "controls": [
+    {
+      "element": "select",
+      "id": "color",
+      "type": "select",
+      "label": "Color",
+      "options": [
+        {
+          "value": "Violet",
+          "text": "Violet"
+        },
+        {
+          "value": "Gold",
+          "text": "Gold"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        }
+      ],
+      "default": "Violet"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear grid"
+    }
+  ]
+}
