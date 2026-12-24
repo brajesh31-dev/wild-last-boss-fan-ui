@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-star-tile-repeat",
+  "version": "0.1.0",
+  "description": "Paint four master tile colors and mirror the pattern over a 4\u00d74 decorative mosaic with an alternate rotation mode.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "star-tile-repeat.css",
+    "star-tile-repeat.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "star-tile-repeat"
+  }
+}
