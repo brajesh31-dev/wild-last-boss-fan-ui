@@ -1,0 +1,17 @@
+{
+  "component": "librarian-roll",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset attendance"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export sample roll"
+    }
+  ]
+}
