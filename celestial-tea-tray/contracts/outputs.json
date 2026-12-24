@@ -1,0 +1,9 @@
+{
+  "component": "celestial-tea-tray",
+  "selectors": [
+    "#tray",
+    "#summary",
+    "#status"
+  ],
+  "expectedScenario": "Three occupied slots, two Moon and one Cloud; duplicate cap is enforced."
+}
