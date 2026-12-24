@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-exhibit-poster",
+  "title": "Atlas Exhibit Poster",
+  "category": "Paper Atelier",
+  "description": "Compose an original event poster with typography, accent and aspect settings, without publishing anything.",
+  "entrypoint": "index.html",
+  "script": "atlas-exhibit-poster.js",
+  "stylesheet": "atlas-exhibit-poster.css",
+  "artwork": "assets/atlas-exhibit-poster.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Title",
+      "default": "Celestial atlas",
+      "maxlength": "40"
+    },
+    {
+      "element": "input",
+      "id": "date",
+      "type": "input",
+      "label": "Date label",
+      "default": "Winter folios",
+      "maxlength": "24"
+    },
+    {
+      "element": "select",
+      "id": "theme",
+      "type": "select",
+      "label": "Accent",
+      "options": [
+        {
+          "value": "Gold",
+          "text": "Gold"
+        },
+        {
+          "value": "Violet",
+          "text": "Violet"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        }
+      ],
+      "default": "Gold"
+    },
+    {
+      "element": "select",
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "Portrait",
+          "text": "Portrait"
+        },
+        {
+          "value": "Landscape",
+          "text": "Landscape"
+        }
+      ],
+      "default": "Portrait"
+    }
+  ],
+  "modelSelectors": [
+    "#poster",
+    "#date-out",
+    "#title-out",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
