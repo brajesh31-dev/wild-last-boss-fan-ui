@@ -1,0 +1,7 @@
+{
+  "component": "observatory-program",
+  "walkthrough": "Schedule two slots at 18:00; attempt overlap at 18:15; use 18:30, then clear.",
+  "expected": "Two accepted windows fill four slots and clear restores availability.",
+  "boundary": "Overlap and out-of-bounds length reject without overwriting slots.",
+  "sourceScenario": "../test.cjs"
+}
