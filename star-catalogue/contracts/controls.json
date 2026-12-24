@@ -1,0 +1,44 @@
+{
+  "component": "star-catalogue",
+  "controls": [
+    {
+      "element": "select",
+      "id": "family",
+      "type": "select",
+      "label": "Family",
+      "options": [
+        {
+          "value": "All",
+          "text": "All"
+        },
+        {
+          "value": "Wing",
+          "text": "Wing"
+        },
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Star",
+          "text": "Star"
+        }
+      ],
+      "default": "All"
+    },
+    {
+      "element": "input",
+      "id": "rating",
+      "type": "range",
+      "label": "Minimum rating",
+      "default": "1",
+      "min": "1",
+      "max": "5"
+    },
+    {
+      "element": "input",
+      "id": "favorites",
+      "type": "checkbox"
+    }
+  ]
+}
