@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-observatory-program",
+  "version": "0.1.0",
+  "description": "Schedule fictional observatory activities in quarter-hour slots and prevent overlapping reservations.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "observatory-program.css",
+    "observatory-program.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "observatory-program"
+  }
+}
