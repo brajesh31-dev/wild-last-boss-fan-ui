@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/wild-last-boss-folio-sorter",
+  "version": "0.1.0",
+  "description": "Sort imaginary scrolls by title, age or page length, with ascending/descending and stable tie ordering.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "folio-sorter.css",
+    "folio-sorter.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/wild-last-boss-fan-ui.git",
+    "directory": "folio-sorter"
+  }
+}
