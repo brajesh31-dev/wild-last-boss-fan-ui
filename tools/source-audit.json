@@ -1,0 +1,1580 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "a25569d5b9732269696ee6b47e25d4682cb8be23",
+  "repo": "brajesh31-dev/wild-last-boss-fan-ui",
+  "version": "0.2.0",
+  "licenseSha256": "50f46e3c395f89818e80525134b2dff6fb703e5e278a240478b4084aa3b4a949",
+  "umbrellaBaseName": "wild-last-boss-fan-ui",
+  "currentControls": 31,
+  "held": [
+    {
+      "slug": "constellation-curator",
+      "reasons": [
+        "CSS references excluded artwork assets/constellation-curator.webp and JS hardcodes named franchise characters. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "constellation-curator/constellation-curator.js": "3c4958631a189a45763d55c1da1cf5199749ecd8a62f2d45f7a757ece3022dba",
+        "constellation-curator/constellation-curator.css": "279c62e6e4866242655ef6c1a38a2206df3e4c0a205c38208e163afeafb75a51",
+        "constellation-curator/types/component.d.ts": "e349089363f1183efca194ae11ebe4dccb8c566eceab3e0ac912cbb33bdc3372"
+      }
+    },
+    {
+      "slug": "librarian-roll",
+      "reasons": [
+        "JS hardcodes named franchise character data. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "librarian-roll/librarian-roll.js": "193129b25f5b8479bfe0bf2ece9577923d0f3c450a9fa0b58ed82f07010ba3db",
+        "librarian-roll/librarian-roll.css": "01fa7ee32562e706c714e5bfff5bbd35313da19b488e7bcca9f8c0368024e598",
+        "librarian-roll/types/component.d.ts": "adca113d0fd6e00929c1a436bb3a14ad622f3fb4b0055b029bae418b7b28538c"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "armillary-alignment",
+      "baseName": "wild-last-boss-armillary-alignment",
+      "description": "Rotate three decorative rings to match their target angle offsets and show alignment tolerance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rings",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative armillary alignment",
+          "role": "img"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "armillary-alignment/armillary-alignment.js": "6508f63372725a76cf38b8be8d228d893426b36ca28371b77ad857b05a413a88",
+        "armillary-alignment/armillary-alignment.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "armillary-alignment/types/component.d.ts": "f7ea016a171e3898065d8720fedc5a01e83fa7d62f793300d84ad32397821253"
+      }
+    },
+    {
+      "slug": "atlas-bookmarks",
+      "baseName": "wild-last-boss-atlas-bookmarks",
+      "description": "Create numbered paper ribbon bookmarks with labels; duplicate pages are rejected and results sorted numerically.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "240"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Lyra",
+          "maxlength": "32"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "atlas-bookmarks/atlas-bookmarks.js": "2a49edf63e16d196f50e4b3c3b93f41c837d639216091980a3f41a31361524b0",
+        "atlas-bookmarks/atlas-bookmarks.css": "01fa7ee32562e706c714e5bfff5bbd35313da19b488e7bcca9f8c0368024e598",
+        "atlas-bookmarks/types/component.d.ts": "e2298d694be1748c26171ebeb5257cda69a040789aca44cf74869b526df97792"
+      }
+    },
+    {
+      "slug": "atlas-coordinate-pin",
+      "baseName": "wild-last-boss-atlas-coordinate-pin",
+      "description": "Place a decorative coordinate marker on a bounded paper grid and mirror its x position.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid-svg",
+          "element": "svg",
+          "viewbox": "0 0 220 220",
+          "aria-label": "Fictional coordinate pin",
+          "role": "img"
+        },
+        {
+          "id": "x",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "y",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "10"
+        },
+        {
+          "id": "mirror",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "atlas-coordinate-pin/atlas-coordinate-pin.js": "1c5355e818aa8a2ca68483a02a5fa0deb8335c6920029c23249216362cf069be",
+        "atlas-coordinate-pin/atlas-coordinate-pin.css": "eb363bdfd92b75583125bfa0aba8352ec5277dfcdfdbac03b7660f41717cd0bf",
+        "atlas-coordinate-pin/types/component.d.ts": "e73137e2012e20b6671414b930d1d593231cfac4ee28f8b5c38c33868fd3e562"
+      }
+    },
+    {
+      "slug": "atlas-exhibit-poster",
+      "baseName": "wild-last-boss-atlas-exhibit-poster",
+      "description": "Compose an original event poster with typography, accent and aspect settings, without publishing anything.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "date-out",
+          "element": "p"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Celestial atlas",
+          "maxlength": "40"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "value": "Winter folios",
+          "maxlength": "24"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Violet"
+            },
+            {
+              "value": "Teal"
+            }
+          ]
+        },
+        {
+          "id": "layout",
+          "element": "select",
+          "options": [
+            {
+              "value": "Portrait"
+            },
+            {
+              "value": "Landscape"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "atlas-exhibit-poster/atlas-exhibit-poster.js": "f527258a15d6f2232a27985326f84b3797126ab328a4c2480bf1ba1018102003",
+        "atlas-exhibit-poster/atlas-exhibit-poster.css": "52d7cb2a63d522b9de776371996a7fc09d6d8de6596c7daef6b9b39287a8f1c3",
+        "atlas-exhibit-poster/types/component.d.ts": "18e5849f1edc574bdfea6381ba03c45a486f36da733cd2d287da2d94b24570e8"
+      }
+    },
+    {
+      "slug": "atlas-itinerary",
+      "baseName": "wild-last-boss-atlas-itinerary",
+      "description": "Compose a decorative indoor reading itinerary from unique imaginary stations and calculate total minutes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "route",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "div"
+        },
+        {
+          "id": "stop",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon desk"
+            },
+            {
+              "value": "Wing gallery"
+            },
+            {
+              "value": "Tea nook"
+            },
+            {
+              "value": "Star prints"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "atlas-itinerary/atlas-itinerary.js": "bfd6688870b715cf16f3a924197aacb2d2a74eb3c35622a0994f5980f6a4404a",
+        "atlas-itinerary/atlas-itinerary.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "atlas-itinerary/types/component.d.ts": "0b1356ef785fbe69ea6e7f24e0d52409c14fc0f3e7eda004da6db845ac0de245"
+      }
+    },
+    {
+      "slug": "celestial-folio-index",
+      "baseName": "wild-last-boss-celestial-folio-index",
+      "description": "Filter eight imaginary sky folios by section, query and a maximum folio number with simultaneous constraints.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "records",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "section",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Stars"
+            },
+            {
+              "value": "Garden"
+            }
+          ]
+        },
+        {
+          "id": "limit",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "1",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "celestial-folio-index/celestial-folio-index.js": "4090abd3ce241a07b424e6aae72fa00fd886d358f2bec1be00cd9b3e78858baa",
+        "celestial-folio-index/celestial-folio-index.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "celestial-folio-index/types/component.d.ts": "b2d37d11d0daf3e4c53e5169df1ed232061b11808d4a531c9fb57b59d8f42e84"
+      }
+    },
+    {
+      "slug": "celestial-tea-tray",
+      "baseName": "wild-last-boss-celestial-tea-tray",
+      "description": "Place fictional paper cup tokens on a six-slot tray; each design has a two-cup quota.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "token",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Star"
+            },
+            {
+              "value": "Cloud"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "celestial-tea-tray/celestial-tea-tray.js": "4a4626be3059ebb6bf104a96aec854d9380e251445c57249765240920f8d7c1e",
+        "celestial-tea-tray/celestial-tea-tray.css": "880829767a1754016d95906ebb2051bd4334d7a1bf059ef3aa8b5ef6ed965a6e",
+        "celestial-tea-tray/types/component.d.ts": "120e8823361826e9907e33a62cc09fde8ae7a1a3c1c84538019bc2f1aaea9bfe"
+      }
+    },
+    {
+      "slug": "constellation-tags",
+      "baseName": "wild-last-boss-constellation-tags",
+      "description": "Assign up to three unique constellation ribbon tags, toggle them independently and export the selected set.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tags",
+          "element": "div"
+        },
+        {
+          "id": "picked",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "constellation-tags/constellation-tags.js": "f630f8659b475dd8f152557849d3140e8869381abd4f5e88813b87faaf619912",
+        "constellation-tags/constellation-tags.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "constellation-tags/types/component.d.ts": "f84af440541f072a792f99eaee49791192da1b41748e8478575b34cbb8bcbb6b"
+      }
+    },
+    {
+      "slug": "craft-reserve",
+      "baseName": "wild-last-boss-craft-reserve",
+      "description": "Track fictional paper crafting stock and reservation counts separately, respecting available quantity.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stocks",
+          "element": "div"
+        },
+        {
+          "id": "stock",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Ribbon"
+            },
+            {
+              "value": "Stamps"
+            }
+          ]
+        },
+        {
+          "id": "qty",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "release",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "craft-reserve/craft-reserve.js": "b52f0750c59e0345b2f74de913b5236a5e429b16c752eb334e16d94582edd8e8",
+        "craft-reserve/craft-reserve.css": "eb363bdfd92b75583125bfa0aba8352ec5277dfcdfdbac03b7660f41717cd0bf",
+        "craft-reserve/types/component.d.ts": "6a2e3ae534356f1158c3b6c900026849e38e03ef57feb8b6f6cb0db728b8c3bf"
+      }
+    },
+    {
+      "slug": "desk-constellation",
+      "baseName": "wild-last-boss-desk-constellation",
+      "description": "Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "desk-grid",
+          "element": "div"
+        },
+        {
+          "id": "scholar",
+          "element": "select",
+          "options": [
+            {
+              "value": "Scholar A"
+            },
+            {
+              "value": "Scholar B"
+            },
+            {
+              "value": "Scholar C"
+            },
+            {
+              "value": "Scholar D"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional labels; neutral examples only."
+        },
+        {
+          "id": "desk",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "desk-constellation/desk-constellation.js": "78a5dea48c561f3bdec9e75e3126c94853721e499eb31d53b18ae581d7135087",
+        "desk-constellation/desk-constellation.css": "1fa3b152b11d02a2e680cf297cb0d957594a1f11d8f5b6e97f015f612fd98fb8",
+        "desk-constellation/types/component.d.ts": "dc8b0f5ef56c3bb6cbeb0e35a0ed789b4cdab0d112c4eb5cb1e9c178ab1d52d3"
+      }
+    },
+    {
+      "slug": "folio-sorter",
+      "baseName": "wild-last-boss-folio-sorter",
+      "description": "Sort imaginary scrolls by title, age or page length, with ascending/descending and stable tie ordering.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "dir",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-sorter/folio-sorter.js": "bc90cc062f948ff546d82d674792d65999568dde0b94711c74ac596b0f62aed7",
+        "folio-sorter/folio-sorter.css": "eb363bdfd92b75583125bfa0aba8352ec5277dfcdfdbac03b7660f41717cd0bf",
+        "folio-sorter/types/component.d.ts": "ada6f41b6faa914c911ce2ba65a1c05e4a7f8d26ca2880d4847bb9cf65dd1bd2"
+      }
+    },
+    {
+      "slug": "ink-mixture",
+      "baseName": "wild-last-boss-ink-mixture",
+      "description": "Interpolate between two decorative RGB ink colors with variable blend ratio.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mix",
+          "element": "div"
+        },
+        {
+          "id": "code",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#7a5894"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#b88c44"
+        },
+        {
+          "id": "mixing",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-mixture/ink-mixture.js": "80ef083dd085d86629ed463d2ff5be58beb8838cf75360835a6fb1e4b44fdc13",
+        "ink-mixture/ink-mixture.css": "f39d8ff6c5daff2eca8df9ad0ecaa12ce5e918c5c4ccbbb9738318fedff675be",
+        "ink-mixture/types/component.d.ts": "d642caca503a32cc051dbb568eaf00a40e328fa806c273395c0eb2af9a9dbcb7"
+      }
+    },
+    {
+      "slug": "lantern-contrast",
+      "baseName": "wild-last-boss-lantern-contrast",
+      "description": "Compare two decorative lantern colors using relative luminance and show a contrast ratio preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lantern",
+          "element": "div"
+        },
+        {
+          "id": "ratio",
+          "element": "div"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "color",
+          "value": "#f8efda"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#34264c"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-contrast/lantern-contrast.js": "49aeec18d85b575d759bd300b27aec1c356a2b7b880c285b4c2d506457c627f8",
+        "lantern-contrast/lantern-contrast.css": "55134e639e62abc306c07646f0e6af27658079c93dfa5b2cf5c2c13ba39c967c",
+        "lantern-contrast/types/component.d.ts": "5ab4ce91181fcd8f620ad8527d8ba692b5ea9a0b0bb27b0d8c0e56cf0bf19c8c"
+      }
+    },
+    {
+      "slug": "lantern-garden-grid",
+      "baseName": "wild-last-boss-lantern-garden-grid",
+      "description": "Arrange lantern markers on a decorative 3×3 grid with a no-adjacent-identical-color rule and clear/remove interaction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "Violet"
+            },
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Teal"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-garden-grid/lantern-garden-grid.js": "6aa5394d7ebc1ba5f6b2a5ef857c07d421a17ecf5a7b76dc6f5d818e99cc979b",
+        "lantern-garden-grid/lantern-garden-grid.css": "7cc43efe86753ed1a725bb7b176c89aa43cd433edfc80dd93c6e91b2fa810be5",
+        "lantern-garden-grid/types/component.d.ts": "7a78161e8f2f476a1c4a34e1c5940733b3459a944e91a2f14d601be928df7192"
+      }
+    },
+    {
+      "slug": "manor-lending",
+      "baseName": "wild-last-boss-manor-lending",
+      "description": "Check out and return fictional celestial folios with individual copy capacities and an overdue-free sample ledger.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "folio",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon catalogue"
+            },
+            {
+              "value": "Lyra atlas"
+            },
+            {
+              "value": "Garden journal"
+            }
+          ]
+        },
+        {
+          "id": "lend",
+          "element": "button"
+        },
+        {
+          "id": "back",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "manor-lending/manor-lending.js": "bdb7a7206fafc99a52e59d74072a8aa199d9a71c7ef8bec59908ffae6c806bfe",
+        "manor-lending/manor-lending.css": "01fa7ee32562e706c714e5bfff5bbd35313da19b488e7bcca9f8c0368024e598",
+        "manor-lending/types/component.d.ts": "9c60293879c059954b5f34302358183e918c9310bdc0b3e63136f0847bab27d7"
+      }
+    },
+    {
+      "slug": "moon-calligraphy",
+      "baseName": "wild-last-boss-moon-calligraphy",
+      "description": "Compose plain-text calligraphy with writing mode, paper tone and a bounded font size.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "div"
+        },
+        {
+          "id": "letter",
+          "element": "div"
+        },
+        {
+          "id": "words",
+          "element": "input",
+          "value": "Quiet moon",
+          "maxlength": "40"
+        },
+        {
+          "id": "direction",
+          "element": "select",
+          "options": [
+            {
+              "value": "horizontal-tb",
+              "label": "Horizontal"
+            },
+            {
+              "value": "vertical-rl",
+              "label": "Vertical"
+            }
+          ],
+          "optionDomainNote": "Read selected label as summary; preserve option value/label."
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "24",
+          "min": "16",
+          "max": "42"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-calligraphy/moon-calligraphy.js": "38fe263fc52fa33315f686d2fa9546302f35b740d6b34f256267a5f4db77efa9",
+        "moon-calligraphy/moon-calligraphy.css": "f10819fb6a5e5f7fa6c7eff276182ddeba22bc8bb65a98035c02a87c5e01e5df",
+        "moon-calligraphy/types/component.d.ts": "0ef18426f86636cf8c7f866914799ce27ea8011f63dc711eb1bcd1e5d21e000c"
+      }
+    },
+    {
+      "slug": "moon-phase-dial",
+      "baseName": "wild-last-boss-moon-phase-dial",
+      "description": "Select eight illustrative moon silhouettes and independently adjust decorative scale. This is a diagram of labels, not real date forecasting.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "phase",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Illustrative moon silhouette",
+          "role": "img"
+        },
+        {
+          "id": "name",
+          "element": "div"
+        },
+        {
+          "id": "step",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "7"
+        },
+        {
+          "id": "scale",
+          "element": "input",
+          "type": "range",
+          "value": "75",
+          "min": "40",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-phase-dial/moon-phase-dial.js": "cd3c61292c959b15f8b592e0747216d86c99ded217a1e491d1695e635d693e1a",
+        "moon-phase-dial/moon-phase-dial.css": "145667d0dfe5a49815ae6d936a4ebaf107418234ee3c7764d1fc61bf4041e7fc",
+        "moon-phase-dial/types/component.d.ts": "611fa103a4da9616c087f6fe6a3b95703cb9af8a1579146c38c523eef5474b37"
+      }
+    },
+    {
+      "slug": "night-garden-gradient",
+      "baseName": "wild-last-boss-night-garden-gradient",
+      "description": "Preview a three-stop decorative gradient using personal colors, angle and movable midpoint.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "gradient",
+          "element": "div"
+        },
+        {
+          "id": "css",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#34264c"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#7a5894"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#b88c44"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "stop",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "10",
+          "max": "90"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "night-garden-gradient/night-garden-gradient.js": "b8177d7b90628ad9ad70b523dcaf61199451402606d9f76adfeb62f595c4bf9b",
+        "night-garden-gradient/night-garden-gradient.css": "b00b72a497d26e01eae1ef7169c44776b326908c844ee5552497a470574b4f28",
+        "night-garden-gradient/types/component.d.ts": "6e8f22eb60c2b2d30319c9cd1c061273d4d003d7d7e9fcaf60dd6f8e46a3b1aa"
+      }
+    },
+    {
+      "slug": "notice-atelier",
+      "baseName": "wild-last-boss-notice-atelier",
+      "description": "Compose three fictional noticeboard cards and set compact or roomy spacing for preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notices",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "input",
+          "value": "Atlas club",
+          "maxlength": "35"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "Pens and paper at noon."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "layout",
+          "element": "select",
+          "options": [
+            {
+              "value": "Compact"
+            },
+            {
+              "value": "Roomy"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notice-atelier/notice-atelier.js": "a63c962768c6246627b075003f88e03d3e4fe2287e8c62d4e7235a8464006fa6",
+        "notice-atelier/notice-atelier.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "notice-atelier/types/component.d.ts": "60281faa291045edd025c5de424b59e49d2736bd5f92140f537b2bfb96ea2e76"
+      }
+    },
+    {
+      "slug": "observatory-program",
+      "baseName": "wild-last-boss-observatory-program",
+      "description": "Schedule fictional observatory activities in quarter-hour slots and prevent overlapping reservations.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slots",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "select",
+          "options": [
+            {
+              "value": "Star prints"
+            },
+            {
+              "value": "Tea break"
+            },
+            {
+              "value": "Atlas reading"
+            }
+          ]
+        },
+        {
+          "id": "start",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "4"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "observatory-program/observatory-program.js": "86869d4f96e86b7873974083b380dfed52c5ce536700130956ce418eb607c872",
+        "observatory-program/observatory-program.css": "eb363bdfd92b75583125bfa0aba8352ec5277dfcdfdbac03b7660f41717cd0bf",
+        "observatory-program/types/component.d.ts": "356540d8d4f20f45ba55c536419a107c88e058018bb9cef558f76c17b73587bc"
+      }
+    },
+    {
+      "slug": "origami-star",
+      "baseName": "wild-last-boss-origami-star",
+      "description": "Explore a purely decorative symmetric star silhouette with point count, inner radius and rotation controls.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "star-svg",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative star shape",
+          "role": "img"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "inner",
+          "element": "input",
+          "type": "range",
+          "value": "42",
+          "min": "15",
+          "max": "85"
+        },
+        {
+          "id": "rotate",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "180"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "origami-star/origami-star.js": "ab0c7e6c17c98c7185a1e27e5719ea375a45529c54b0eb1274461fefa1d8fce8",
+        "origami-star/origami-star.css": "01fa7ee32562e706c714e5bfff5bbd35313da19b488e7bcca9f8c0368024e598",
+        "origami-star/types/component.d.ts": "9ec4a8016c98555db0ec139e3897c5a50edb9797ce8d76c716f1eb6a7fe696fa"
+      }
+    },
+    {
+      "slug": "paper-layer-stack",
+      "baseName": "wild-last-boss-paper-layer-stack",
+      "description": "Reorder three translucent decorative paper layers, adjust selected opacity and restore previous edits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "collage",
+          "element": "div"
+        },
+        {
+          "id": "layers",
+          "element": "div"
+        },
+        {
+          "id": "layer",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Wing"
+            },
+            {
+              "value": "Seal"
+            }
+          ]
+        },
+        {
+          "id": "opacity",
+          "element": "input",
+          "type": "range",
+          "value": "65",
+          "min": "10",
+          "max": "100"
+        },
+        {
+          "id": "apply",
+          "element": "button"
+        },
+        {
+          "id": "front",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-layer-stack/paper-layer-stack.js": "711cf5f733752a7716046de367b9caac6302ff40332ed901db867bdb55118cb4",
+        "paper-layer-stack/paper-layer-stack.css": "72b39628a9f9eafa16f59bf76a03d7d94ae59e4e895689e98ed59d28a5d360ea",
+        "paper-layer-stack/types/component.d.ts": "7f7911965643b998fe2d293cc76d1ee018c718c66560ff827cb52faaad8d62ca"
+      }
+    },
+    {
+      "slug": "reading-weight",
+      "baseName": "wild-last-boss-reading-weight",
+      "description": "Track three fictional readings by completed pages and calculate a weighted total rather than average percentages.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "div"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "100"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "30"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "50"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-weight/reading-weight.js": "97c7f2c8e8d3c85d541a2dd046e481f80340a2ef186c8bf3df912b8597934214",
+        "reading-weight/reading-weight.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "reading-weight/types/component.d.ts": "d438fc0b611fa455df3d59106ae5e51e008c4179f7d712589630dc6c63e30b8b"
+      }
+    },
+    {
+      "slug": "reflection-ledger",
+      "baseName": "wild-last-boss-reflection-ledger",
+      "description": "Save dated fictional reflections, filter independently and export the full chronological list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "journal",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Quiet star reading."
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reflection-ledger/reflection-ledger.js": "5ab4abb261bde60cbe59a2b7c3e2f75eab39c2613fc0409fd97b59e93b977af8",
+        "reflection-ledger/reflection-ledger.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "reflection-ledger/types/component.d.ts": "3be5393917ea4df548c808ce66e14977e98f9828fe3334c5981956ab83d2ee0d"
+      }
+    },
+    {
+      "slug": "screen-lattice",
+      "baseName": "wild-last-boss-screen-lattice",
+      "description": "Design a decorative paper window lattice with horizontal and vertical divisions and frame width.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lattice",
+          "element": "svg",
+          "viewbox": "0 0 300 220",
+          "aria-label": "Decorative lattice",
+          "role": "img"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "frame",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "screen-lattice/screen-lattice.js": "fca73ca0d700ad08971cd8cc41c9edc93003b0e4a79f54418f079293f56919b3",
+        "screen-lattice/screen-lattice.css": "a478fcfa28cc02027e67f4571e0e6f2acd156b6509cb0e5ff8c23f8b40a7ceeb",
+        "screen-lattice/types/component.d.ts": "90ba56461bb5fe590531f627bd7e394221978c4f648583dc5d7cfbc78c87c2ad"
+      }
+    },
+    {
+      "slug": "shelf-insignia",
+      "baseName": "wild-last-boss-shelf-insignia",
+      "description": "Preview embossed numbered labels using a chosen prefix, count and start number with zero-padding.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "prefix",
+          "element": "input",
+          "value": "LY",
+          "maxlength": "5"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "number",
+          "value": "1",
+          "min": "1",
+          "max": "99"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shelf-insignia/shelf-insignia.js": "8b6070d182086ba81b57ba2df85c227d168ca23bb48c162fbe09751379fda1f5",
+        "shelf-insignia/shelf-insignia.css": "3eb5698dc1afde117a6053b428ed4be2debfd522eb33b332de16f9e2778a1d70",
+        "shelf-insignia/types/component.d.ts": "e33560dba5d123aec8541cfbbc7fccd14cdcbcfc6e14a2b8478f48ab11f4d1f7"
+      }
+    },
+    {
+      "slug": "star-catalogue",
+      "baseName": "wild-last-boss-star-catalogue",
+      "description": "Filter fictional star motif cards by icon family and rating, with a favorite-only toggle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "records",
+          "element": "div"
+        },
+        {
+          "id": "family",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Wing"
+            },
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Star"
+            }
+          ]
+        },
+        {
+          "id": "rating",
+          "element": "input",
+          "type": "range",
+          "value": "1",
+          "min": "1",
+          "max": "5"
+        },
+        {
+          "id": "favorites",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-catalogue/star-catalogue.js": "0cebd0da634f9b7bc4d52be0ad13222aae1311126b5bdc364a3c3983a6db8e86",
+        "star-catalogue/star-catalogue.css": "01fa7ee32562e706c714e5bfff5bbd35313da19b488e7bcca9f8c0368024e598",
+        "star-catalogue/types/component.d.ts": "f80ca7cf40d733ac5d684d3f2f236eba84f38dfaf283ca5e1d0f3350ff38dc85"
+      }
+    },
+    {
+      "slug": "star-memory",
+      "baseName": "wild-last-boss-star-memory",
+      "description": "Match four decorative motif pairs using native buttons and a move counter. Wrong pair remains until the next selection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-memory/star-memory.js": "9db5ed017a5f9124b260fb9385b91f9a1ab532a87536fa6175a6293f4f8a698c",
+        "star-memory/star-memory.css": "a3d6660bc42eb72b114c6347aba67ce5d94d48658e59d2a6b8fc16ccff3a253d",
+        "star-memory/types/component.d.ts": "06f92b7214dd97bb173d2ae932b15f7c8091f7b8f44535089167e826cd998880"
+      }
+    },
+    {
+      "slug": "star-tile-repeat",
+      "baseName": "wild-last-boss-star-tile-repeat",
+      "description": "Paint four master tile colors and mirror the pattern over a 4×4 decorative mosaic with an alternate rotation mode.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mosaic",
+          "element": "div"
+        },
+        {
+          "id": "master",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#b88c44"
+        },
+        {
+          "id": "paint",
+          "element": "button"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Repeat"
+            },
+            {
+              "value": "Mirror"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-tile-repeat/star-tile-repeat.js": "36da8df534ed598e33af54c63a4b6f651f3a4bae3fd9e0185572e33aba910c8d",
+        "star-tile-repeat/star-tile-repeat.css": "23da0436c660b96a00a357f94c1f05e3a55ea05b035fac8de4848c6b90aace2f",
+        "star-tile-repeat/types/component.d.ts": "f7b967842d7617b2a146f18a58e54c657474c542018898b223c11df27b024ba7"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Desk Constellation uses neutral Scholar A–D examples; Moon Calligraphy preserves selected label/value pairs. All fictional atlas, paper and sky models. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
