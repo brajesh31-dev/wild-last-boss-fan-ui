@@ -34,3 +34,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Widen the page cap only with bounds and matching input description.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Add page integer1–240 and trimmed nonempty label. Duplicate page rejected, duplicate label across separate pages allowed. Rows sorted numeric page; Remove exact page record, Clear all. No saved persistence, export or real records. Native number/text fields and named Remove page controls. Read visible list and count, previous error status may persist. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
