@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "screen-lattice",
+  "scenario": "Decorative drawing pane count is product, internal line count sum minus two.",
+  "sourceSha256": "fca73ca0d700ad08971cd8cc41c9edc93003b0e4a79f54418f079293f56919b3",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "20 PANES"
+    },
+    {
+      "kind": "count",
+      "selector": "#lattice line",
+      "expected": 7
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rows",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 PANES"
+        },
+        {
+          "kind": "count",
+          "selector": "#lattice line",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cols",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PANES"
+        },
+        {
+          "kind": "count",
+          "selector": "#lattice line",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#frame",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#lattice rect",
+          "name": "stroke-width",
+          "expected": "10"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PANES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
