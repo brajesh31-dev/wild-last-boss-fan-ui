@@ -33,3 +33,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Add rows with distinct ordinals and update the permitted range when necessary.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Eight fixed invented tuples; trim/lowercase search matches joined title/section/index, section exact and latest maximum conjunctive. Original order, empty results valid. No real celestial data or catalog service. Native input events for all three; inspect visible count and first row rather than assuming filter clears search. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
