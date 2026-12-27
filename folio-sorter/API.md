@@ -32,3 +32,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Add sortable columns with explicit numeric/string comparison.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Immutable tuples sorted by selected key (title locale, numeric age/pages) and reverse flag. Tie comparator uses original index after sign reversal, preserving original order in either direction. New key retains reverse flag. No actual catalog or astronomical data. Read ordered cards and summary direction, not just first row; use exact numeric-valued select. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
