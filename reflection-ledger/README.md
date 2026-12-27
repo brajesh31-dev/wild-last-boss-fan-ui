@@ -38,3 +38,7 @@ To embed the actual independent control, use the tested [embedding example](exam
 ## License
 
 The software-only MIT grant does not relicense anime names, fan illustrations or underlying intellectual property. See [LICENSE](LICENSE). The illustrated experience is unofficial and peaceful, with fictional records and decorative diagrams.
+
+## Verified v0.2.0 release download
+
+[Download exact audited original-code archive](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/releases/download/reflection-ledger-v0.2.0/brajesh31-dev-wild-last-boss-reflection-ledger-0.2.0.tgz). Compare SHA-256 against [GitHub archive inventory](../docs/STAGING-GITHUB.md), then locally install the downloaded archive with scripts disabled. Existing audited type-only declarations are included, no new declarations, HTML or artwork. The independently public GitHub Packages version may require registry authentication. Public npm remains unsubmitted.
