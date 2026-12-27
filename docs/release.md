@@ -1,33 +1,24 @@
-# Code-only release and publication
+# Strict candidate release and historical publication
 
-The illustrated umbrella and component packages are private. Never publish these to a registry. Ordinary code-only staging creates a private guarded candidate with neutral SVG placeholders, excludes fan artwork, and retains underlying anime IP exclusions.
+Historical v0.1.0: 32 public -code versions and one release with 34 explicit assets (32 archives plus integrity documents), neutral HTML/SVG edition, preserved. Strict proposed v0.2.0 uses 29 eligible exact original JS/CSS controls plus umbrella with reviewed existing generic type-only declarations, approved code-focused docs/license/metadata. Constellation Curator held fixed CSS WebP/named JS; Librarian Roll held named runtime. Desk Constellation generic host options must be neutral, no named source HTML values in candidate. New unsuffixed identities @brajesh31-dev/wild-last-boss-<slug> and @brajesh31-dev/wild-last-boss-fan-ui. Three forms (GitHub organization, personal npm, organization npm), 30 each, 90 conditional offline variants (60 offline npm forms, staging deferred). New strict excludes all HTML/art/neutral replacements/examples/new declarations/protected names/media/audio/tools/dependencies. Original private illustrated manifests and source/art remain; do not rewrite to force eligibility. No new publication claimed.
 
-## Local verification
+## Local preflight
+Record exact current main SHA, original runtime/type hashes, 31 original controls/32 WebP, holds and rights scope. Retain source contracts, actual browser/examples, illustrated archive check and security/advisory separately. Build strict archives in fresh temporary output; verify exact tar allowlist, manifest identity/version/exports, original JS/CSS/types bytes, digest, clean offline installation scripts disabled. Native browser loads actual installed paths and byte matches for individual/umbrella forms, no source fallback. Compatible host markup/art outside package only. Intercept local Blob payload without actual file creation. No actual navigation, finance, health, booking or communications.
 
-`bash tools/verify-code-release.sh` stages and installs all 32 private code-only packages explicitly offline. `node tools/prepare-code-archives.cjs /tmp/empty-release-dir` separately prepares the exact 32 publishable code-only archives in an explicitly empty temporary output directory. It removes the private flag only from those staged manifests, verifies package names and GitHub-only registry configuration, packs and installs each exact tarball offline, verifies content and writes SHA256SUMS and packages.json (SHA256 and SHA512 integrity). It does not authenticate or publish. Each package uses a distinct -code name; the umbrella is @brajesh31-dev/wild-last-boss-fan-ui-code.
+## Pages
+Verify current exact source checks, built artifact and live route at intended SHA; prior successful deployment does not prove latest code. No changes to original gallery art/runtime for held controls.
 
-The staged UI can be tested with COMPONENT_ROOT, GALLERY_ROOT and EXAMPLE_ROOT pointing to the staged directory; the same native browser scenarios and embedding checks run against the neutral placeholders.
+## External release and package
+Historical v0.1.0 -code package versions/release assets remain immutable. Historical neutral staging tools retained solely for prior offline verification; do not invoke historical publisher now. Before separately authorized new release/package confirm exact target SHA, identities/version/digests, destination/scope, visibility/quota and normal owner auth. No existing version overwrite, direct illustrated private publication, bypass or unauthorized charge. GitHub automatic tag source archives may contain original art and are not explicit strict payload. Actual registry version/visibility/integrity and named release assets separately verified. If action error, inspect actual state before retry, no blind repeat.
 
-## GitHub Release
-
-After owner approval, run the manual **Publish verified code-only GitHub Release** workflow on main with confirmation `release-code-only`. It verifies source contracts, security, locked browser tests, illustrated archives, exact code-only archive preparation and staged interactions before using the job-scoped GitHub token to create a new version tag/release and attach all 32 code-only tarballs plus checksums and the manifest. It refuses to overwrite an existing release. GitHub automatically provides source ZIP/tar archives of the tagged public repository, which may still contain the existing fan artwork; the explicitly prepared release attachments are the code-only deliverables and do not include that artwork.
-
-## GitHub Packages
-
-Only after owner approval of package scope and account/billing/visibility, run **Publish verified code-only GitHub Packages** on main with confirmation `publish-github-packages` and scope umbrella-only, components-only, or all-code-only. The same verification gate runs, then the script verifies candidate integrity and checks that a package/version is absent. An existing matching version is skipped idempotently; differing versions or authentication/network failure stop publication without overwrite. The publisher is confined to GitHub Actions workflow_dispatch on main with an explicit confirmation and scope. It uses only https://npm.pkg.github.com; the temporary npm config references the short-lived action token, is deleted after the step, and never stores credentials in source. Registry verification checks integrity after each version. Visibility and billing remain account-level decisions; this workflow does not set public/private visibility or publish to the public npm registry.
-
-Manual workflows are not automatically dispatched. The public illustrated repository is not a registry package. Original code MIT terms do not grant rights to underlying anime IP or fan artwork.
-
-## GitHub Pages
-
-The gated Pages workflow validates source, browser interactions, examples, illustrated and code-only archives before assembling the static gallery. Static artifacts exclude CI browser dependencies.
-
+## Report evidence
+Record SHA, actual run links, checks/pass/fail/blockers, archive digests, installed path/bytes, actual Pages/security/advisory and external package/release availability independently. Local archive is not publication. Public npm staging deferred. [Packages](packages.md), [Testing](testing.md), [Threat model](threat-model.md).
 
 ## Atlas-specific application
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Celestial Folio Index
 
