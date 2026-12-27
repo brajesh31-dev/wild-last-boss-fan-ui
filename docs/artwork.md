@@ -4,14 +4,14 @@ All 32 WebP files are newly generated original fan-inspired illustrations. The p
 
 The gallery cover depicts a peaceful fictional celestial manor and golden atlas. The hero is a five-part illustration strip; its portraits are used via CSS background positioning to identify the archivist controls. Each standalone component has its own distinct illustration. The art is decorative and never replaces actual interactive functionality.
 
-Do not include artwork in a code-only release; use the neutral placeholder candidate generator.
+Historical neutral v0.1.0 preserved; strict v0.2.0 omits all original/neutral art and HTML, Curator fixed CSS art/names and Librarian Roll named runtime held. No code rewrite to force eligibility.
 
 
 ## Atlas-specific application
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Celestial Folio Index
 
@@ -23,7 +23,7 @@ Sort imaginary scrolls by title, age or page length, with ascending/descending a
 
 ### Constellation Tags
 
-Assign up to three unique constellation ribbon tags, toggle them independently and export the selected set. Toggle Moon, Comet and Garden then attempt Window; export and toggle Moon off. Only three unique tags are saved; removing Moon leaves two. Fourth selection leaves set unchanged; toggling a selected tag removes it. For the implementation contract refer to the [component API](../constellation-tags/API.md) and [standalone example](../constellation-tags/example.html).
+Assign up to three unique constellation ribbon tags, toggle them independently and export the selected set. Toggle Moon, Comet and Garden then attempt Window; toggle Moon off. Only three unique tags are saved; removing Moon leaves two. Fourth selection leaves set unchanged; toggling a selected tag removes it. For the implementation contract refer to the [component API](../constellation-tags/API.md) and [standalone example](../constellation-tags/example.html).
 
 ### Manor Lending
 
