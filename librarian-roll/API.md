@@ -32,3 +32,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Use only fictional sample labels, never real student attendance data.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Five fixed fictional named records cycle Absent→Present→Late→Absent. Reset sets all Absent; explicit local JSON export handler includes records and state, not executed. Held source-only due fixed named franchise runtime. No actual attendance, student/personal records or communication. Generated buttons name state, redraw restores focus by index; fixture uses positional selector, text counts only. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
