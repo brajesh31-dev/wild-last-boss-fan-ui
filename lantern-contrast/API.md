@@ -34,3 +34,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Use actual tested foreground/background pairs in your own application; this example is not an audit.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Native paper/ink hex inputs compute sRGB relative luminance ratio, rounded two decimals display; summary tests raw ratio>=4.5. Swap exchanges appearance, ratio symmetric. No full accessibility certification, actual lighting or physical device. Native colors and numeric ratio readable, do not infer complete WCAG conformance. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
