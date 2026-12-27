@@ -7,17 +7,17 @@ node tools/verify-contracts.cjs
 node tools/verify-security.cjs
 node tools/verify-all.cjs
 bash tools/verify-pack.sh
-bash tools/verify-code-release.sh
+## Historical neutral archive gate: see release runbook
 ```
 
-The component runner discovers each test.cjs from the umbrella manifest and executes its scenario with assertions against the actual standalone page. It decodes original art, checks horizontal overflow and page errors and tests exports where applicable. Gallery tests verify 31 results, category and search filters, real iframe interaction and height fitting. A separate embedding test verifies each executable example resolves its actual component. Use TEST_ONLY=component-id for a narrow component regression test. The archive shell script uses a fresh local cache and temp install directories per package with --offline, --ignore-scripts, audit/fund/update disabled. It verifies file presence after installation.
+The component runner discovers each test.cjs from the umbrella manifest and executes its scenario with assertions against the actual standalone page. It decodes original art, checks horizontal overflow and page errors and historically tests local exports where applicable. Gallery tests verify 31 results, category and search filters, real iframe interaction and height fitting. A separate embedding test verifies each executable example resolves its actual component. Use TEST_ONLY=component-id for a narrow component regression test. The archive shell script uses a fresh local cache and temp install directories per package with --offline, --ignore-scripts, audit/fund/update disabled. It verifies file presence after installation.
 
 
 ## Atlas-specific application
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Manor Lending
 
@@ -46,3 +46,6 @@ Compose an original event poster with typography, accent and aspect settings, wi
 ### Atlas Itinerary
 
 Compose a decorative indoor reading itinerary from unique imaginary stations and calculate total minutes. Add Moon desk twice, add Tea nook, then remove last. Duplicate rejected; total rises to 25 then back to 15 minutes. No station may occur twice; undo drops only latest. For the implementation contract refer to the [component API](../atlas-itinerary/API.md) and [standalone example](../atlas-itinerary/example.html).
+
+
+Strict v0.2.0 new actual installed paths and original byte proof for individual/umbrella, no source fallback. New fixtures intercept local Blob definition and filename rather than actual download. Historical neutral source and prior checks separate. Hold Curator/Librarian Roll. No HTML/art/replacements/examples/new declarations/media. Public npm staging deferred. [Packages](packages.md).
