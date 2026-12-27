@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "shelf-insignia",
+  "sourceSha256": "8b6070d182086ba81b57ba2df85c227d168ca23bb48c162fbe09751379fda1f5",
+  "scenario": "Prefix trimmed nonempty, start integer1–99, native count1–12; valid last label<=99. Invalid clears labels and status summary INVALID LABEL RANGE. Two digit formatting with zero pad; labels literal, no official credentials, actual inventory or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 LABELS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "98"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID LABEL RANGE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 LABELS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#prefix",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID LABEL RANGE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#prefix",
+        "value": "EX"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#labels .label:first-child",
+          "expected": "EX-98"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
