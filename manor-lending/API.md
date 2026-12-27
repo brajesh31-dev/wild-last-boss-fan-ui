@@ -34,3 +34,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Define titles with distinct IDs and positive capacities, keeping ledger messages fictional.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Three fixed invented books copies2/1/3. Lend decrements available if positive, Return increments only below initial maximum. Ledger appends successful action text, rejected action not appended; previous status may persist after new success. No actual lending, identity, transaction or tracking. Native folio select and explicit actions, no disabled guards so inspect status. Count available copies not transactions. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
