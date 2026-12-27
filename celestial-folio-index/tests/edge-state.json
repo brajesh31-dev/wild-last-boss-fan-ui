@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "celestial-folio-index",
+  "sourceSha256": "4090abd3ce241a07b424e6aae72fa00fd886d358f2bec1be00cd9b3e78858baa",
+  "scenario": "Eight fixed invented tuples; trim/lowercase search matches joined title/section/index, section exact and latest maximum conjunctive. Original order, empty results valid. No real celestial data or catalog service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 FOLIOS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#section",
+        "value": "Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 FOLIOS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#limit",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 FOLIOS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": " 4 "
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 FOLIOS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#section",
+        "value": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 FOLIOS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
