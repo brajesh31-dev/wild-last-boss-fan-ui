@@ -18,14 +18,14 @@ This is the actual local state reflected in the model, not a decorative screensh
 
 ### Install and embed
 
-From the component folder, use a local, explicitly offline archive:
+For the historical private illustrated source only, from the component folder use a local, explicitly offline archive:
 
 ```sh
 npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-wild-last-boss-atlas-coordinate-pin-0.1.0.tgz
 ```
 
-The illustrated package is private to prevent accidental upload. A separate code-only edition is staged with neutral art. After successful owner publication, the GitHub Packages install target is `@brajesh31-dev/wild-last-boss-atlas-coordinate-pin-code@0.1.0` with `--registry=https://npm.pkg.github.com`; it requires GitHub package access. The public npm registry is never used.
+The historical illustrated v0.1.0 source remains private to prevent accidental upload; historical code-only `@brajesh31-dev/wild-last-boss-atlas-coordinate-pin-code@0.1.0` release and package versions remain unchanged. The separately proposed exact v0.2.0 code-only edition, pending independent archive and publication verification, uses original JS/CSS and byte-identical, audited original generic `types/component.d.ts` declarations plus package metadata/license/notices (no new or rewritten declarations admitted). It excludes HTML, raster and neutral artwork, source examples and presentation assets. Only after verified GitHub Packages publication and with appropriate registry access is the conditional target `npm install @brajesh31-dev/wild-last-boss-atlas-coordinate-pin@0.2.0 --registry=https://npm.pkg.github.com`. Public npm submission remains deferred. Independently provide compatible same-origin host DOM and authorized decoration; planned component subpaths are `.` or `./script.js`, `./style.css` and `./types`; umbrella equivalents `./atlas-coordinate-pin`, `./atlas-coordinate-pin/style.css` and `./atlas-coordinate-pin/types`. The existing declarations describe native selectors, not a runtime class or mount API. Load the script after markup in its own browser document, not as Node runtime code.
 
 To embed the actual independent control, use the tested [embedding example](example.html) from a local static server. An iframe with a descriptive title isolates each component's DOM IDs. The standalone page does not need the gallery. Preserve sibling HTML/CSS/JS and assets relative paths; do not use remote font scripts or external calls.
 ## Developer guides
