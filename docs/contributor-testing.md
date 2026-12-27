@@ -13,7 +13,7 @@ The root tools have distinct responsibilities:
 - `verify-pack.sh` packs and installs 32 illustrated private packages offline.
 - `verify-code-release.sh` packs and installs 32 private code-only candidates offline.
 - `prepare-code-archives.cjs` prepares and verifies the distinct 32 publishable code-only tarballs without publishing.
-- The raw browser and example suites are also run against the staged code-only candidate with neutral art.
+- Historically raw browser and embedding checks ran against neutral-staged v0.1.0, distinct from strict candidates.
 
 Each layer catches different defects. A static contract pass cannot prove an interaction operates. A browser pass cannot prove a package includes its required files. An offline package pass cannot prove the registry has a published version. An advisory audit cannot prove an application has no vulnerabilities.
 
@@ -49,11 +49,11 @@ Use getByRole/getByLabel where a stable accessible name exists. Static form IDs 
 
 Dynamic buttons may rebuild the model. Use locators that resolve the new elements rather than holding a stale DOM element handle. If a tile name changes from unknown to yes, target the new accessible name after cycling.
 
-### Inspect actual downloads
+### Historical download test and new intercepted payloads
 
-Several demos provide local JSON exports using a Blob URL. The test harness's downloadFile helper expects a button accessible name and an output filename. It waits for the actual browser download, checks suggestedFilename and reads the file. Assert the parsed JSON contents, including whether the export is full data or filtered display. For example, Reflection Ledger exports all entries even when its search returns zero visible rows.
+Several demos provide local JSON exports using a Blob URL. The historical test harness's downloadFile helper expected a button accessible name and an output filename. It waits for the actual browser download, checks suggestedFilename and reads the file. Assert the parsed JSON contents, including whether the export is full data or filtered display. For example, Reflection Ledger exports all entries even when its search returns zero visible rows.
 
-Do not assert that clicking Export is sufficient. It could create the wrong filename, incorrect content or no download at all. The gallery search test similarly opens the real iframe and changes a control inside it rather than counting static cards alone.
+New strict tests intercept local Blob payload and filename without creating files. Do not invoke actual downloads. Do not assert that clicking Export is sufficient. It could create the wrong filename, incorrect content or no download at all. The gallery search test similarly opens the real iframe and changes a control inside it rather than counting static cards alone.
 
 ## Add a regression after an identified bug
 
@@ -61,9 +61,9 @@ Record what was observed, which workflow failed, and the exact expected behavior
 
 A passing targeted test is useful evidence, but shared assumptions may still be broken. If you change gallery.js or a general packaging tool, run the full suite, examples and code-only staged checks. If you add an external package dependency, do not bypass the zero-runtime-dependency guard: reconsider architecture and obtain appropriate review.
 
-## Test staged neutral art
+## Historical neutral staging proof
 
-Prepare exact code-only archives:
+Historical offline-neutral preparation only; not the new strict verification and never invoke old publisher.
 
 ```sh
 OUT="$(mktemp -d)"
@@ -76,7 +76,7 @@ The original scenario modules from the checkout exercise the staged actual HTML 
 
 ## Evidence and claims
 
-Report exact passed counts, source SHA, browser version and any known limitation. The verified baseline is 96 responsive cases, 31 embedding cases, 32 illustrated offline installs, 32 private code-only installs, 32 publishable code-only exact archive installs and staged browser/embedding passes. The successful local locked dependency audit is point-in-time. A future release must rerun the gates against its intended version.
+Report exact passed counts, source SHA, browser version and any known limitation. Historical documented baseline is 96 responsive cases, 31 embedding cases, 32 illustrated offline installs, 32 private code-only installs, 32 publishable code-only exact archive installs and staged browser/embedding passes. The successful local locked dependency audit is point-in-time. A future release must rerun the gates against its intended version.
 
 Do not claim formal accessibility or security certification from these checks. See Accessibility evaluation and Threat model. If a check cannot be run, identify the specific blocker and avoid reporting it as passed.
 
@@ -85,7 +85,7 @@ Do not claim formal accessibility or security certification from these checks. S
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Manor Lending
 
@@ -114,3 +114,6 @@ Compose an original event poster with typography, accent and aspect settings, wi
 ### Atlas Itinerary
 
 Compose a decorative indoor reading itinerary from unique imaginary stations and calculate total minutes. Add Moon desk twice, add Tea nook, then remove last. Duplicate rejected; total rises to 25 then back to 15 minutes. No station may occur twice; undo drops only latest. For the implementation contract refer to the [component API](../atlas-itinerary/API.md) and [standalone example](../atlas-itinerary/example.html).
+
+
+Strict v0.2.0 actual installed path/byte proof for exact JS/CSS/types, no source fallback; 29 eligible plus umbrella, Curator/Librarian Roll held. Source fixture outside package; no HTML/art/new declarations/examples/media. No actual exports or npm staging.
