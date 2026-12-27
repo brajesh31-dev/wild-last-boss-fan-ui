@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "star-tile-repeat",
+  "sourceSha256": "36da8df534ed598e33af54c63a4b6f651f3a4bae3fd9e0185572e33aba910c8d",
+  "scenario": "Four master colors fill sixteen decorative cells through Repeat or Mirror indexing. Paint updates selected master only, exactly four cells share each master in either pattern. Independent ink input not auto-synced on master selection. Pattern change remaps arrangement without changing colors. No real tile production or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "REPEAT · 16 TILES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Mirror"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MIRROR · 16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#master",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MIRROR · 16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MIRROR · 16 TILES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#paint"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#mosaic [data-master=\"2\"]",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Repeat"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "REPEAT · 16 TILES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
