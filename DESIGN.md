@@ -134,3 +134,6 @@ Filter fictional star motif cards by icon family and rating, with a favorite-onl
 ### Night Garden Gradient
 
 Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. The CSS expression is derived only from trusted bounded native fields. Add more stops with ordered positions and tests; do not assemble styles from arbitrary script.
+
+
+Strict consumers own compatible markup and independently cleared visuals. Original31 source scenes and32 art preserved, held Curator and Librarian Roll source only. Historical neutral replacement format preserved, strict no art/HTML. Decorative coordinate/ring/sky models not astronomy, navigation or targeting. Numeric contrast not certification.
