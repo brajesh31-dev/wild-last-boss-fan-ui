@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: '21 4 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/test-runtime/package.json
+      - tools/test-runtime/package-lock.json
+      - tools/verify-security.cjs
+      - .github/workflows/security.yml
 permissions:
   contents: read
 concurrency:
