@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-tags",
+  "sourceSha256": "f630f8659b475dd8f152557849d3140e8869381abd4f5e88813b87faaf619912",
+  "scenario": "Six fixed decorative tags in Set, limit three. Fourth distinct rejected with status, selected tag click removes even at cap. Remove/re-add changes insertion order. Clear empties Set, export disabled empty; explicit local JSON stores current Set order, fixture does not export. Fictional tag choices, no navigation or actual data.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/3 TAGS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 TAGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Comet"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 TAGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/3 TAGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Window"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Maximum three tags"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 TAGS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#picked",
+          "expected": "Comet · Garden · Moon"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#save",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
