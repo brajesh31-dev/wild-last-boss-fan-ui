@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-contrast",
+  "sourceSha256": "49aeec18d85b575d759bd300b27aec1c356a2b7b880c285b4c2d506457c627f8",
+  "scenario": "Native paper/ink hex inputs compute sRGB relative luminance ratio, rounded two decimals display; summary tests raw ratio>=4.5. Swap exchanges appearance, ratio symmetric. No full accessibility certification, actual lighting or physical device.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "SAMPLE ≥4.5"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#paper",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SAMPLE ≥4.5"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "1.00:1"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
