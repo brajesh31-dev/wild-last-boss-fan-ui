@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-curator",
+  "sourceSha256": "3c4958631a189a45763d55c1da1cf5199749ecd8a62f2d45f7a757ece3022dba",
+  "scenario": "Fixed named franchise figure/portrait roster with unique decorative star labels. Assign rejects duplicate across different selected figures, accepted even same current star snapshots. Selection itself not in history, assigned selection loads stored star but unassigned preserves current input. Reverse toggles polyline traversal only; Reset snapshots clears assignments and forward direction, Undo restores arrangement/reverse only. Check reports completeness, no real astronomy/navigation. Held source-only names and CSS sprite.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/5 STARS · FORWARD"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 STARS · FORWARD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#people button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 STARS · FORWARD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Star already assigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#star",
+        "value": "Vela"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 STARS · FORWARD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/5 STARS · FORWARD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reverse"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/5 STARS · REVERSE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 STARS · FORWARD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/5 STARS · REVERSE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
