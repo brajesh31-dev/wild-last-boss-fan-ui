@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "celestial-tea-tray",
+  "sourceSha256": "4a4626be3059ebb6bf104a96aec854d9380e251445c57249765240920f8d7c1e",
+  "scenario": "Six empty decorative slots, at most two of each selected token. Clicking empty inserts selected token unless cap; occupied click clears regardless selection. Clear empties all, previous status may persist. No beverage, cooking or actual service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 CUPS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 1 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 CUPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 2 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 CUPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 3 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Two-token limit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 1 Moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 CUPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 3 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 CUPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 CUPS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
