@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "component": "notice-atelier",
+  "scenario": "Capacity and stale rejection message, duplicates permitted.",
+  "sourceSha256": "a63c962768c6246627b075003f88e03d3e4fe2287e8c62d4e7235a8464006fa6",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/3 NOTES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#headline",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "A sample card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Fill fields or remove a note"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/3 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#layout",
+        "value": "Roomy"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#notices article",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#notices article:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 NOTES"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Fill fields or remove a note"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
