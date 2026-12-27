@@ -35,3 +35,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Only use fictional slots and revise the UI if time window count changes.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Four fixed mock slots; Add selects starting index and integer length, validates range/end and rejects overlap without partial fill. Adjacent nonoverlap allowed. Clear empties all; prior status can remain after success. No real observatory, astronomy schedule or booking. Native activity/start/length labels, textual slots and summary; invalid status distinct. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
