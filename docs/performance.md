@@ -4,21 +4,21 @@ The application is a finite static collection, not a large server-rendered servi
 
 ## Assets and initial navigation
 
-There are 32 distinct original WebP files: one gallery cover, one hero portrait strip, and one original illustration for each of the other 57 controls. At the verified baseline they totaled 6,783,104 bytes. Those are on-disk art bytes, not a measurement of network response size or total page payload. The hero image is wide because it represents five distinct portrait panels. The standard component art is cropped from original themed contact sheets and stored as individual WebPs.
+There are 32 distinct original WebP files: one gallery cover, one hero portrait strip, and one original illustration for each of the other 30 controls. At the verified baseline they totaled 5,000,506 bytes. Those are on-disk art bytes, not a measurement of network response size or total page payload. The hero image is wide because it represents five distinct portrait panels. The standard component art is cropped from original themed contact sheets and stored as individual WebPs.
 
 The root gallery uses lazy-loaded component-card images; the browser test forces eager decoding to verify every image exists. A real first visit may not load every lower-page thumbnail immediately, depending on browser behavior. The selected standalone iframe loads one real app and its own art. This is not a dynamically fetched package bundle; all files are static.
 
-Individual standalone panels have no gallery dependency. Serving a single component folder reduces what is needed for that integration. Do not link directly to the full root gallery if you only need the crop or receipt interaction. The independent embedding example demonstrates a single iframe path.
+Individual standalone panels have no gallery dependency. Serving a single component folder reduces what is needed for that integration. Do not link directly to the full root gallery if you only need the individual atlas folio interaction. The independent embedding example demonstrates a single iframe path.
 
 ## Rendering cost and bounded models
 
 The components redraw small DOM sections using replaceChildren and native elements. This allows a straightforward implementation and avoids a framework runtime, but rebuilding a subtree has a cost and can affect focus. The shipped data sets are intentionally small:
 - 5 archivist assignments for the hero;
-- 9 cells in Logic Grid;
-- 16 cells in Tile Mosaic;
+- bounded cells in Lantern Garden Grid;
+- four master colors in Star Tile Repeat;
 - 8 memory cards;
-- 3 ledger records;
-- limited numeric inputs for packaging/shelf label generation;
+- bounded reserve quantities and local reflection records;
+- limited numeric inputs for shelf label generation;
 - small SVG shapes controlled by range inputs.
 
 This is appropriate for local demonstrations. It does not imply the same approach will scale efficiently to tens of thousands of rows or a complex shared state application. If expanding a model, measure the update cost and memory usage; consider incremental keyed rendering instead of replacing the whole subtree. Preserve keyboard focus when elements are recreated.
@@ -43,13 +43,13 @@ When changing the layout:
 
 The project has no audio, no background video or third-party fonts loaded by runtime. The illustrations are local and decorative. The styles include a reduced-motion media rule and the browser contextualizes one narrow-width case with that preference. If adding motion, prefer short CSS transitions that do not hide feedback or delay validation, and honor the media preference.
 
-For art changes, preserve aspect ratio and relative paths, check WebP decoding and compare file sizes before committing. Do not replace original artwork with copied official images. The code-only candidate uses neutral SVG placeholders, so its smaller payload and appearance differ from the illustrated version; the scripted interactions are still tested.
+For art changes, preserve aspect ratio and relative paths, check WebP decoding and compare file sizes before committing. Do not replace original artwork with copied official images. Historical neutral edition uses SVG replacements; new strict candidate omits art/HTML and relies on host cleared presentation, measure actual consumer separately. No payload speed claim.
 
 ## Measuring rather than guessing
 
 Use browser developer tools locally:
 - Network panel: disable cache for a cold load, inspect actual transferred bytes and waterfall for the root versus a standalone component.
-- Performance panel: record a real interaction (e.g. assigning a folio, filtering a list, editing a crop) and inspect scripting, rendering and layout.
+- Performance panel: record a real interaction (e.g. assigning a folio, filtering a list, editing a decorative bookplate) and inspect scripting, rendering and layout.
 - Responsive viewport: set 930, 390, 320 and custom widths; observe scrolling without relying solely on screenshots.
 - Memory panel: if testing long sessions, create a representative sequence of additions and resets and inspect whether retained objects grow unexpectedly.
 
@@ -57,7 +57,7 @@ Record date, browser/runtime version, viewport, device and scenario in a perform
 
 ## Static build and release artifact
 
-The Pages builder copies only approved package files excluding tools/CI browser dependencies, and verifies 32 index HTML entrypoints, 32 original WebPs and 31 embedding examples. This prevents accidentally publishing a large local browser installation in the site. Code-only archive staging excludes original images and substitutes local neutral SVGs. The offline archive checks use isolated temporary directories and files, not a persistent runtime environment.
+The Pages builder copies only approved package files excluding tools/CI browser dependencies, and verifies 32 index HTML entrypoints, 32 original WebPs and 31 embedding examples. This prevents accidentally publishing a large local browser installation in the site. Historical neutral archive used local SVG substitutes. Strict includes no source or replacement art or HTML. The offline archive checks use isolated temporary directories and files, not a persistent runtime environment.
 
 If improving page-build performance, ensure the artifact whitelist remains explicit and verify counts after changes. Avoid adding a bundler purely to improve a superficial metric; this project intentionally serves independent files. For a real large application, benchmark the target environment and decide on packaging, compression and caching based on measured requirements.
 
@@ -68,7 +68,7 @@ See Testing, Theme customization and Accessibility evaluation.
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Manor Lending
 
