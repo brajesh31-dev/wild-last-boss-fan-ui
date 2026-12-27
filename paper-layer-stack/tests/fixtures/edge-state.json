@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-layer-stack",
+  "scenario": "Model snapshots restore order and opacity but not input values.",
+  "sourceSha256": "711cf5f733752a7716046de367b9caac6302ff40332ed901db867bdb55118cb4",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "FRONT SEAL"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#opacity",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#opacity",
+          "expected": "10"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#layers .card:first-child",
+          "expected": "Moon · 10%"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#front"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "FRONT MOON"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "FRONT SEAL"
+        },
+        {
+          "kind": "text",
+          "selector": "#layers .card:first-child",
+          "expected": "Moon · 10%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#layers .card:first-child",
+          "expected": "Moon · 65%"
+        },
+        {
+          "kind": "value",
+          "selector": "#opacity",
+          "expected": "10"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
