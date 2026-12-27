@@ -11,6 +11,8 @@ An **unofficial fan-inspired UI library** for a peaceful fantasy constellation a
 - [Start with the illustrated atlas](#start-with-the-illustrated-atlas)
 - [Install and integrate](#install-and-integrate)
 - [Component catalogue](#component-catalogue)
+- [Native worked recipes](#native-worked-recipes)
+- [Strict package inventory](docs/packages.md)
 - [Working with the source](#working-with-the-source)
 - [Testing and release](#testing-and-release)
 - [Privacy and licensing](#privacy-and-licensing)
@@ -22,7 +24,7 @@ The atlas is an editorial collection rather than a dashboard. Dark violet ink an
 
 ![Five celestial archivist portrait panels](constellation-curator/assets/constellation-curator.webp)
 
-Open [Constellation Curator](constellation-curator/index.html) first. It uses a five-person roster, a five-slot route and interactive star assignments. Select Ruphas, assign Lyra, then select Dina. Reusing Lyra is rejected so every person retains a unique star. Assign Vela and three further stars to complete the map; reverse its direction, then undo and compare the output. This is a local fictional puzzle, not a map of the physical sky or an attempt to reproduce the story's fictional magic. The portraits can be navigated with the keyboard and activation preserves focus on the chosen archivist. The route itself is expressed as both visible SVG and text, with the number of assigned stars in the summary.
+Open [Constellation Curator](constellation-curator/index.html) first. It uses a five-person roster, a five-slot route and interactive star assignments. Select first illustrated archivist, assign Lyra, then select second archivist. Reusing Lyra is rejected so every person retains a unique star. Assign Vela and three further stars to complete the map; reverse its direction, then undo and compare the output. This is a local fictional puzzle, not a map of the physical sky or an attempt to reproduce the story's fictional magic. The portraits can be navigated with the keyboard and activation preserves focus on the chosen archivist. The route itself is expressed as both visible SVG and text, with the number of assigned stars in the summary.
 
 Choose a section in the gallery to browse or type a fragment of a component title into search. Preview through the embedded iframe, or open the standalone page to use it in a larger window. A filter changes which catalogue entries are shown; it does not mutate the component state. Each example uses its own folder and can be opened separately without the gallery.
 
@@ -30,7 +32,7 @@ Choose a section in the gallery to browse or type a fragment of a component titl
 
 The illustrated source is private package material in the npm sense: its manifest prevents accidental publication. Clone or download the repository to a working directory and open the root index directly. Plain HTML, CSS and JavaScript have no runtime install step. For an optional local server, run:
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 Open the local server at port 8000. From the gallery, every link and example uses a relative path; preserve the folder tree when deploying at a subpath such as GitHub Pages.
 
@@ -38,7 +40,13 @@ An existing locally verified illustrated archive can be installed without a regi
 ```sh
 npm install --offline ./brajesh31-dev-wild-last-boss-fan-ui-0.1.0.tgz
 ```
-The name is not a claim that any archive is published. Follow [release procedures](docs/release.md) to make one locally. A separately prepared neutral code-only package removes anime-themed illustration and text/art-specific branding for distribution and may be sent to the GitHub Packages registry only by an authorized maintainer. No public npm registry publication is instructed here.
+Historical v0.1.0: 32 public -code versions and one release with 34 explicit assets (32 archives plus integrity documents), neutral HTML/SVG edition, preserved. Strict proposed v0.2.0 uses 29 eligible exact original JS/CSS controls plus umbrella with reviewed existing generic type-only declarations, approved code-focused docs/license/metadata. Constellation Curator held fixed CSS WebP/named JS; Librarian Roll held named runtime. Desk Constellation generic host options must be neutral, no named source HTML values in candidate. New unsuffixed identities @brajesh31-dev/wild-last-boss-<slug> and @brajesh31-dev/wild-last-boss-fan-ui. Three forms (GitHub organization, personal npm, organization npm), 30 each, 90 conditional offline variants (60 offline npm forms, staging deferred). New strict excludes all HTML/art/neutral replacements/examples/new declarations/protected names/media/audio/tools/dependencies. Original private illustrated manifests and source/art remain; do not rewrite to force eligibility. No new publication claimed.
+
+Historical [v0.1.0 release](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/releases/tag/v0.1.0). Once an actual verified strict archive exists, install in a clean offline consumer:
+
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
+
+Supply compatible labeled markup before IIFE, separate document, own cleared visuals; strict package has no source page or artwork. Existing generic type-only declarations describe actual contracts, not callable runtime exports. Verify actual installed JS/CSS paths and original response bytes, no source fallback. See [package inventory](docs/packages.md), [release](docs/release.md) and [integration](docs/integration.md).
 
 Each component comes with a short installation command, an exact independent manifest, standalone example, CSS tokens, accessibility and state guides, selectors, tests and fixtures. For host integration prefer an iframe with a meaningful title and bounded width. The host controls layout; avoid global stylesheet import or combining component scripts that expect their own DOM. See [integration](docs/integration.md) for isolation and paths.
 
@@ -170,7 +178,7 @@ Track three fictional readings by completed pages and calculate a weighted total
 
 <img src="librarian-roll/assets/librarian-roll.webp" width="260" alt="Librarian Roll original celestial illustration">
 
-Toggle imaginary librarians through present/late/absent states and compute separate counts. Demonstrate a fictional three-state choice with separate roll totals. Aster is Present, Mira Late; exported second record reflects Late. A third activation would cycle Late back to Absent.
+Toggle imaginary librarians through present/late/absent states and compute separate counts. Demonstrate a fictional three-state choice with separate roll totals. First row Present, second Late; no actual file output invoked. A third activation would cycle Late back to Absent.
 
 [Open control](librarian-roll/index.html) · [Guide](librarian-roll/README.md) · [Embed example](librarian-roll/example.html) · [API](librarian-roll/API.md)
 
@@ -202,7 +210,7 @@ Track fictional paper crafting stock and reservation counts separately, respecti
 
 <img src="reflection-ledger/assets/reflection-ledger.webp" width="260" alt="Reflection Ledger original celestial illustration">
 
-Save dated fictional reflections, filter independently and export the full chronological list. Separate local filtering from export semantics. Zero visible entries but one saved entry, present in the JSON export. Empty date or note is rejected; search never alters the data.
+Save dated fictional reflections, filter independently and export the full chronological list. Separate local filtering from export semantics. Zero visible entries but one saved entry, existing complete local JSON definition remains separate from filtered projection. Empty date or note is rejected; search never alters the data.
 
 [Open control](reflection-ledger/index.html) · [Guide](reflection-ledger/README.md) · [Embed example](reflection-ledger/example.html) · [API](reflection-ledger/API.md)
 
@@ -302,15 +310,65 @@ Filter fictional star motif cards by icon family and rating, with a favorite-onl
 
 <img src="night-garden-gradient/assets/night-garden-gradient.webp" width="260" alt="Night Garden Gradient original celestial illustration">
 
-Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Explore reusable digital color tokens and gradient export. Summary and CSS export contain matching angle and midpoint. Stop stays between 10 and 90; color input sanitizes hex.
+Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Explore reusable digital color tokens and gradient export. Summary and preview contain matching angle and midpoint; existing optional CSS payload definition separate. Stop stays between 10 and 90; color input sanitizes hex.
 
 [Open control](night-garden-gradient/index.html) · [Guide](night-garden-gradient/README.md) · [Embed example](night-garden-gradient/example.html) · [API](night-garden-gradient/API.md)
+
+## Native worked recipes
+
+All 31 synthetic behaviors derive from existing real fixture and source scenario code, not a new observed browser pass. No actual astronomy, navigation, targeting, health advice, finance, booking, records, communications, audio or file creation. Existing local Blob payload definitions may be intercepted rather than saving files; this documentation review performs no downloads.
+
+| Control | Try | Expected | Model boundary |
+|---|---|---|---|
+| [Constellation Curator](constellation-curator/index.html) | Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. | The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. | An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. Held fixed artwork and named JS; symbolic decorative stars. |
+| [Celestial Folio Index](celestial-folio-index/index.html) | Select Stars, lower Latest folio to 5, then search lyra. | One matching folio, Lyra note, remains. | A search mismatch yields zero records without removing the underlying eight. |
+| [Folio Sorter](folio-sorter/index.html) | Sort by Age and reverse. Inspect the named live model and verify the expected summary before resetting. | Vela leads ascending; Lyra leads descending; Amber and Draco tie stably. | Equal sort keys keep original order; reversing affects the comparison, not ties. |
+| [Constellation Tags](constellation-tags/index.html) | Toggle Moon, Comet and Garden then attempt Window; toggle Moon off. | Only three unique tags are saved; removing Moon leaves two. | Fourth selection leaves set unchanged; toggling a selected tag removes it. |
+| [Manor Lending](manor-lending/index.html) | Lend Lyra atlas twice, then return once. | The second checkout is rejected and all six copies become available again. | Return is rejected at full capacity; checkout rejected at zero stock. |
+| [Atlas Bookmarks](atlas-bookmarks/index.html) | Add page 12 twice; change page to 2 and add, then remove page 2. | One ribbon remains and page 2 precedes page 12 while present. | Blank labels, fractions, out-of-range and duplicate pages reject without adding. |
+| [Shelf Insignia](shelf-insignia/index.html) | Set start 12, then 99 with four labels, then count one. | Invalid range clears previews; one label at LY-99 becomes valid. | Ranges exceeding two-digit numbering reject; blank prefixes do not generate labels. Decorative label, not official credential. |
+| [Observatory Program](observatory-program/index.html) | Schedule two slots at 18:00; attempt overlap at 18:15; use 18:30, then clear. | Two accepted windows fill four slots and clear restores availability. | Overlap and out-of-bounds length reject without overwriting slots. |
+| [Lantern Contrast](lantern-contrast/index.html) | Choose white and black, swap, then make both black. | The ratio is 21.00:1 for opposite extremes and 1.00:1 for identical colors. | Ratio is symmetric under swapping; same color has minimum contrast. Numeric contrast does not establish conformance. |
+| [Lantern Garden Grid](lantern-garden-grid/index.html) | Place Violet at cell 1, attempt same at cell 2, then switch Gold and place it. Remove cell 1. | Different neighbor colors are accepted; removal decreases count. | Only orthogonal in-row/column neighbors count; occupied click removes rather than overwrites. |
+| [Origami Star](origami-star/index.html) | Choose eight points and rotate 40 degrees. | The polygon has 16 alternating vertices and the summary updates. | The slider bounds prevent zero radii or invalid counts. |
+| [Star Tile Repeat](star-tile-repeat/index.html) | Paint master A red and switch Mirror. | The first tile is red and mirrored fourth tile references A. | Changing pattern does not change the four master colors. |
+| [Celestial Tea Tray](celestial-tea-tray/index.html) | Place Moon in two slots, attempt a third, switch Cloud and place again. | Three occupied slots, two Moon and one Cloud; duplicate cap is enforced. | Occupied slots release their token; rejected quota consumes no slot. |
+| [Reading Weight](reading-weight/index.html) | Finish Short atlas and read 15 pages of Journal. | Thirty-five pages of the total one hundred are marked. | Ranges keep progress between zero and each book length. |
+| [Librarian Roll](librarian-roll/index.html) | Activate first synthetic roster row once and second twice. | First row Present, second Late; no actual file output invoked. | A third activation would cycle Late back to Absent. Held named runtime; no actual attendance. |
+| [Desk Constellation](desk-constellation/index.html) | Seat first neutral host choice North, reject second North, seat second East, move first South. | Two scholars remain seated, North becomes empty. | A destination occupied by another scholar rejects before old position is cleared. Host-owned neutral options only; no actual seating or bookings. |
+| [Notice Atelier](notice-atelier/index.html) | Pin initial note then Quiet archive, switch Roomy and remove latter. | Spacing becomes 18 pixels; note count drops from two to one. | At three notes or empty fields, addition rejects without changing card list. |
+| [Craft Reserve](craft-reserve/index.html) | Reserve two Paper, reject another twelve, release one. | The total ends at one reserved. | Reject fractional, zero, oversize and negative resulting quantities. Toy resources, no actual procurement. |
+| [Reflection Ledger](reflection-ledger/index.html) | Save the initial reflection, search garden, then inspect saved count. | Zero visible entries but one saved entry, existing complete local JSON definition remains separate from filtered projection. | Empty date or note is rejected; search never alters the data. Synthetic text only, no real private diary. |
+| [Moon Calligraphy](moon-calligraphy/index.html) | Switch to Vertical and set size 33. | The actual text writing-mode becomes vertical-rl with size 33. | Empty text stays empty; native slider constrains font size. |
+| [Ink Mixture](ink-mixture/index.html) | Choose black and white and blend 25%, then 100%. | Hex output is #404040, then #ffffff. | Endpoints equal their chosen color; fractional channels round to integers. |
+| [Paper Layer Stack](paper-layer-stack/index.html) | Bring Moon front, set opacity 30, undo. | Moon remains front but opacity returns to 65%. | Undo takes cloned layer objects so editing opacity cannot mutate a saved snapshot. |
+| [Star Memory](star-memory/index.html) | Reveal first and sixth cards; reset. | One correct pair and one move, then zero. | Wrong pairs remain displayed until next click; matched cards are disabled. |
+| [Screen Lattice](screen-lattice/index.html) | Choose 3 rows, 6 columns. Inspect the named live model and verify the expected summary before resetting. | 18 panes and seven internal lines. | Inputs enforce two to eight subdivisions; outer perimeter remains one rect. |
+| [Atlas Exhibit Poster](atlas-exhibit-poster/index.html) | Enter Star display, choose Landscape and Teal. | Preview title updates and summary reads TEAL · LANDSCAPE. | Blank title remains blank; text cannot execute code and no actual publishing occurs. |
+| [Moon Phase Dial](moon-phase-dial/index.html) | Select step 4 and scale 90. Inspect the named live model and verify the expected summary before resetting. | Full is displayed and circle radius equals 90. | This is decorative art, never an astronomical ephemeris or real date estimate. |
+| [Armillary Alignment](armillary-alignment/index.html) | Set rings to 45, 120 and 270, check alignment. | Three rings match target tolerance. | A difference greater than five degrees fails that ring; values are unrelated to real navigation. Decorative puzzle, no real orientation or direction. |
+| [Atlas Coordinate Pin](atlas-coordinate-pin/index.html) | Set column 4 and row 8; mirror x. | Marker moves to abstract (6, 8) at SVG x=130. | Mirroring twice returns the initial column; grid is not geography. |
+| [Atlas Itinerary](atlas-itinerary/index.html) | Add Moon desk twice, add Tea nook, then remove last. | Duplicate rejected; total rises to 25 then back to 15 minutes. | No station may occur twice; undo drops only latest. |
+| [Star Catalogue](star-catalogue/index.html) | Favorite Ivory wing, choose Wing, rating 4 and Favorites only; then unfavorite. | One motif then zero after unfavorite. | Favorite-only does not remove data; no real product rating or account. |
+| [Night Garden Gradient](night-garden-gradient/index.html) | Set 120 degrees and midpoint 70%; inspect the preview and summary. | Summary and preview contain matching angle and midpoint; existing optional CSS payload definition separate. | Stop stays between 10 and 90; color input sanitizes hex. |
 
 ## Working with the source
 
 Source lives in the matching folder named by its slug. Start with its HTML source, then read the CSS tokens and JavaScript implementation. Review the component-specific state document before extending validation: visual indicators, live status and model values must agree. Fixture inputs are artificial and local; do not introduce personal information or real credentials. The gallery manifest is maintained in the root package and gallery script; update both for a new independent component. Make each meaningful file change a single commit, rather than creating synthetic changes or empty commits.
 
 Without dependencies, open an independent HTML page, use the browser keyboard and inspect the model. Change one palette token to see the local style effect. If labels or options change, update the contract fixtures and browser assertions. Do not remove status, accessible names or focus indicators. Visual references are suggestions for this fictional atlas, not an instruction to copy existing show assets.
+
+```mermaid
+flowchart TD
+  G[Illustrated source gallery] --> I[Independent iframe]
+  I --> D[Native labels and handlers]
+  D --> M[Fictional local model]
+  M --> O[Text, CSS and decorative SVG]
+  M --> U[Snapshot undo where present]
+  P[Strict local archive] --> C[Installed JS and CSS]
+  C --> H[Compatible isolated host markup]
+  H --> V[Native state and exact response bytes]
+```
 
 ## Testing and release
 
@@ -326,16 +384,16 @@ npm run verify:security
 npm run verify:browser
 node tools/test-examples.cjs
 npm run verify:archives
-npm run verify:release
+## Historical neutral release check; see separate release runbook.
 ```
 
-There are three independent viewport scenarios per component and gallery: 930, 390 and 320 pixels including reduced motion. Assertions cover actual changing output, not screenshot existence. Separate embedding checks load each example. Local archives are installed offline and checked separately. The source edition and neutral staged edition must both pass before Pages deployment or manual release. The GitHub Actions workflows gate deploys and authorized publication; triggering independent release and package workflows is not automatic. Read the [release guide](docs/release.md) before choosing either.
+There are three independent viewport scenarios per component and gallery: 930, 390 and 320 pixels including reduced motion. Assertions cover actual changing output, not screenshot existence. Separate embedding checks load each example. Local archives are installed offline and checked separately. Historical neutral staged checks remain distinct from current strict archive and actual installed original-code checks. Source, installed/archive, security/advisory, Pages and release separately observed. The GitHub Actions workflows gate deploys and authorized publication; triggering independent release and package workflows is not automatic. Read the [release guide](docs/release.md) before choosing either.
 
 ## Privacy and licensing
 
-The browser examples use local in-memory state, with explicit local downloads where provided. No accounts, telemetry, live anime imagery, external APIs or background services are required. A refresh restores the sample state; save exported files only when an explicit download is appropriate. Host or browser extensions may have their own policies outside this code.
+The browser examples use local in-memory state, with explicit local downloads where provided. No accounts, telemetry, live anime imagery, external APIs or background services are required. A refresh restores the sample state; Existing local file definitions are separate from communication and new test verification intercepts local Blob data without creating files. Host or browser extensions may have their own policies outside this code.
 
-[LICENSE](LICENSE) applies to original software only. The source includes original generated fan-inspired illustrations; anime names, character likenesses and related rights remain with their respective owners. The code-only candidate excludes these assets and uses neutral replacement visual assets. This project is unofficial and is not sponsored or endorsed. Do not reuse anime IP under the mistaken assumption that MIT licenses it.
+[LICENSE](LICENSE) applies to original software only. The source includes original generated fan-inspired illustrations; anime names, character likenesses and related rights remain with their respective owners. Historical v0.1.0 used neutral replacement assets. Strict proposed v0.2.0 excludes all artwork including replacements, HTML and held named-runtime controls. This project is unofficial and is not sponsored or endorsed. Do not reuse anime IP under the mistaken assumption that MIT licenses it.
 
 ## Further reading
 
@@ -343,3 +401,5 @@ The browser examples use local in-memory state, with explicit local downloads wh
 - [Quality and tests](docs/testing.md), [security and privacy](SECURITY.md), [performance](docs/performance.md).
 - [Contribution process](CONTRIBUTING.md), [support](SUPPORT.md), [changes](CHANGELOG.md), [conduct](CODE_OF_CONDUCT.md).
 - [Release and package boundary](docs/release.md), [art and attribution](docs/artwork.md), [maintenance](docs/maintenance.md).
+
+- [Strict package inventory](docs/packages.md), [Privacy](PRIVACY.md), [Notice](NOTICE.md).
