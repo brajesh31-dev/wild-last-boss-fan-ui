@@ -34,3 +34,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Extend to larger tiles with explicit coordinate mapping rather than duplicating markup.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Four master colors fill sixteen decorative cells through Repeat or Mirror indexing. Paint updates selected master only, exactly four cells share each master in either pattern. Independent ink input not auto-synced on master selection. Pattern change remaps arrangement without changing colors. No real tile production or export. Native master/ink/pattern selectors and Paint button; read data-master labels and exact count, not color alone. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
