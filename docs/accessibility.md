@@ -9,7 +9,7 @@ Tests exercise 930, 390 and 320 CSS-pixel widths, with reduced-motion preference
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Atlas Bookmarks
 
@@ -21,7 +21,7 @@ Explore a purely decorative symmetric star silhouette with point count, inner ra
 
 ### Desk Constellation
 
-Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others. Seat Aster North, reject Mira North, seat Mira East, move Aster South. Two scholars remain seated, North becomes empty. A destination occupied by another scholar rejects before old position is cleared. For the implementation contract refer to the [component API](../desk-constellation/API.md) and [standalone example](../desk-constellation/example.html).
+Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others. Seat first neutral host choice North, reject second North, seat second East, move first South. Two scholars remain seated, North becomes empty. A destination occupied by another scholar rejects before old position is cleared. For the implementation contract refer to the [component API](../desk-constellation/API.md) and [standalone example](../desk-constellation/example.html).
 
 ### Ink Mixture
 
@@ -33,4 +33,7 @@ Select eight illustrative moon silhouettes and independently adjust decorative s
 
 ### Night Garden Gradient
 
-Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Set 120 degrees and midpoint 70%; export CSS. Summary and CSS export contain matching angle and midpoint. Stop stays between 10 and 90; color input sanitizes hex. For the implementation contract refer to the [component API](../night-garden-gradient/API.md) and [standalone example](../night-garden-gradient/example.html).
+Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Set 120 degrees and midpoint 70%; inspect the preview and summary. Summary and preview contain matching angle and midpoint; existing optional CSS payload definition separate. Stop stays between 10 and 90; color input sanitizes hex. For the implementation contract refer to the [component API](../night-garden-gradient/API.md) and [standalone example](../night-garden-gradient/example.html).
+
+
+Strict host supplies native labels, compatible markup and cleared visuals; verify actual keyboard/focus, changed summaries, 930/390/320 widths, zoom/reflow/motion separately. Curator/Librarian Roll source-only. Decorative sky/coordinates/rings not actual astronomy or navigation. Numeric ratio not formal conformance. No actual downloads or audio.
