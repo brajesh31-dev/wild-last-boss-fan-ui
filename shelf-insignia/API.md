@@ -33,3 +33,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Change formatting explicitly and revise the upper bound when increasing digits.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Prefix trimmed nonempty, start integer1–99, native count1–12; valid last label<=99. Invalid clears labels and status summary INVALID LABEL RANGE. Two digit formatting with zero pad; labels literal, no official credentials, actual inventory or export. Native labels/ranges and count, invalid state visibly clears labels. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
