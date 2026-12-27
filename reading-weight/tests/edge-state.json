@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "reading-weight",
+  "sourceSha256": "97c7f2c8e8d3c85d541a2dd046e481f80340a2ef186c8bf3df912b8597934214",
+  "scenario": "Three ranges max20/30/50 model pages; meter total sum of raw page values against100, not average of per-book ratios. Each card has native progress with different max. No actual reading records, performance evaluation or digital library.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/100 PAGES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20/100 PAGES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50/100 PAGES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100/100 PAGES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "80/100 PAGES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
