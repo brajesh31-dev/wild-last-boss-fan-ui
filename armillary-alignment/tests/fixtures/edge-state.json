@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "component": "armillary-alignment",
+  "scenario": "Toy decorative angle check uses inclusive absolute difference and stale status.",
+  "sourceSha256": "6508f63372725a76cf38b8be8d228d893426b36ca28371b77ad857b05a413a88",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0° / 0° / 0°"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "0/3 rings within ±5° — targets 45°, 120°, 270°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40° / 0° / 0°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "125"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40° / 125° / 0°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "265"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40° / 125° / 265°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "3/3 rings within ±5° — targets 45°, 120°, 270°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "39"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "39° / 125° / 265°"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "3/3 rings within ±5° — targets 45°, 120°, 270°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "2/3 rings within ±5° — targets 45°, 120°, 270°"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
