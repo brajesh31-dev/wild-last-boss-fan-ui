@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "night-garden-gradient",
+  "scenario": "Literal CSS output, no download activated.",
+  "sourceSha256": "b8177d7b90628ad9ad70b523dcaf61199451402606d9f76adfeb62f595c4bf9b",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "45° · 50% MID"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "360"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "360° · 50% MID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stop",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "360° · 10% MID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#css",
+          "expected": "linear-gradient(360deg, #ffffff 0%, #7a5894 10%, #b88c44 100%)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stop",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "360° · 90% MID"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
