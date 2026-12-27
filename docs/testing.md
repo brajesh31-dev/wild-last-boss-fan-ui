@@ -49,3 +49,7 @@ Compose a decorative indoor reading itinerary from unique imaginary stations and
 
 
 Strict v0.2.0 new actual installed paths and original byte proof for individual/umbrella, no source fallback. New fixtures intercept local Blob definition and filename rather than actual download. Historical neutral source and prior checks separate. Hold Curator/Librarian Roll. No HTML/art/replacements/examples/new declarations/media. Public npm staging deferred. [Packages](packages.md).
+
+## Exact release-source gate
+
+The [source contracts](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/actions/runs/52176160218), [installed package contracts](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/actions/runs/52176160114), [Pages verification](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/actions/runs/52176160121), [dependency audit](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/actions/runs/52176160127), and [CodeQL](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/actions/runs/52176159697) Actions and JavaScript/TypeScript passed at `245ab43116b3e1cfb463dbbdbbbf8b08110cd925`. Source edge fixtures: 93 browser cases, 477 actions and 696 assertions. Installed 174 browser cases: 348 exact JS/CSS response comparisons. All 63 canonical Pages paths, sitemap and robots.txt directly responded HTTP 200.
