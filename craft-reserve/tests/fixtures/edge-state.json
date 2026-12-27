@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "component": "craft-reserve",
+  "scenario": "Fictional stock integer bounds and no partial reservation.",
+  "sourceSha256": "b52f0750c59e0345b2f74de913b5236a5e429b16c752eb334e16d94582edd8e8",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 RESERVED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#stock",
+        "value": "Stamps"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 RESERVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#qty",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#qty",
+          "expected": "5"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reserve"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 RESERVED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Quantity exceeds available or reserved stock"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#qty",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#qty",
+          "expected": "4"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reserve"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 RESERVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#release"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 RESERVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#release"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 RESERVED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
