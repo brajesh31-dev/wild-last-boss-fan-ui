@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "origami-star",
+  "sourceSha256": "ab0c7e6c17c98c7185a1e27e5719ea375a45529c54b0eb1274461fefa1d8fce8",
+  "scenario": "Native point count and inner radius and rotation generate decorative polygon with 2n vertices alternating fixed outer/inner radial values; coordinates rounded two decimals. Rotation affects geometry only, count unaffected. No manufacture, real astronomy, navigation or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 POINTS · 0°"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 POINTS · 0°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rotate",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 POINTS · 90°"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#inner",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 POINTS · 90°"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
