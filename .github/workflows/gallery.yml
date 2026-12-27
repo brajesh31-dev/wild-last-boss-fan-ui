@@ -45,7 +45,9 @@ jobs:
           COMPONENT_ROOT="$RUNNER_TEMP/wild-last-boss-pages-code/staged" GALLERY_ROOT="$RUNNER_TEMP/wild-last-boss-pages-code/staged" node tools/verify-all.cjs
           EXAMPLE_ROOT="$RUNNER_TEMP/wild-last-boss-pages-code/staged" node tools/test-examples.cjs
       - name: Assemble complete site
-        run: node tools/build-pages.cjs _site
+        run: |
+          node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
