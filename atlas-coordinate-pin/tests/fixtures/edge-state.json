@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "atlas-coordinate-pin",
+  "scenario": "Toy square grid mirror involution, no actual geography.",
+  "sourceSha256": "1c5355e818aa8a2ca68483a02a5fa0deb8335c6920029c23249216362cf069be",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "(2, 3)"
+    },
+    {
+      "kind": "count",
+      "selector": "#grid-svg line",
+      "expected": 22
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#x",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "(0, 3)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mirror"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "(10, 3)"
+        },
+        {
+          "kind": "value",
+          "selector": "#x",
+          "expected": "10"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mirror"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "(0, 3)"
+        },
+        {
+          "kind": "value",
+          "selector": "#x",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#y",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "(0, 10)"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
