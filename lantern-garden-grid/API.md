@@ -32,3 +32,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Keep the coordinate neighbor calculation consistent if grid dimensions change.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Nine decorative cells, filling empty inserts selected color if no orthogonal adjacent same color; diagonals allowed, mixed colors adjacent allowed. Clicking occupied clears regardless selected color. Rejected placement no state change; previous status may persist. No physical lighting/real garden. Generated buttons include cell and color/empty, accepted click focus restored; summary count and rejection text. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
