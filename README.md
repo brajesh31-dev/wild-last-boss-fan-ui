@@ -40,7 +40,7 @@ An existing locally verified illustrated archive can be installed without a regi
 ```sh
 npm install --offline ./brajesh31-dev-wild-last-boss-fan-ui-0.1.0.tgz
 ```
-Historical v0.1.0: 32 public -code versions and one release with 34 explicit assets (32 archives plus integrity documents), neutral HTML/SVG edition, preserved. Strict proposed v0.2.0 uses 29 eligible exact original JS/CSS controls plus umbrella with reviewed existing generic type-only declarations, approved code-focused docs/license/metadata. Constellation Curator held fixed CSS WebP/named JS; Librarian Roll held named runtime. Desk Constellation generic host options must be neutral, no named source HTML values in candidate. New unsuffixed identities @brajesh31-dev/wild-last-boss-<slug> and @brajesh31-dev/wild-last-boss-fan-ui. Three forms (GitHub organization, personal npm, organization npm), 30 each, 90 conditional offline variants (60 offline npm forms, staging deferred). New strict excludes all HTML/art/neutral replacements/examples/new declarations/protected names/media/audio/tools/dependencies. Original private illustrated manifests and source/art remain; do not rewrite to force eligibility. No new publication claimed.
+Historical v0.1.0: 32 public -code versions and one release with 34 explicit assets (32 archives plus integrity documents), neutral HTML/SVG edition, preserved. Verified strict GitHub v0.2.0 uses 29 eligible exact original JS/CSS controls plus umbrella with reviewed existing generic type-only declarations, approved code-focused docs/license/metadata. Constellation Curator held fixed CSS WebP/named JS; Librarian Roll held named runtime. Desk Constellation generic host options must be neutral, no named source HTML values in candidate. New unsuffixed identities @brajesh31-dev/wild-last-boss-<slug> and @brajesh31-dev/wild-last-boss-fan-ui. Three forms (GitHub organization, personal npm, organization npm), 30 each, 90 verified offline variants (60 offline npm forms, staging deferred). New strict excludes all HTML/art/neutral replacements/examples/new declarations/protected names/media/audio/tools/dependencies. Original private illustrated manifests and source/art remain; do not rewrite to force eligibility. New GitHub package versions and named releases verified separately.
 
 Historical [v0.1.0 release](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/releases/tag/v0.1.0). Once an actual verified strict archive exists, install in a clean offline consumer:
 
@@ -393,7 +393,7 @@ There are three independent viewport scenarios per component and gallery: 930, 3
 
 The browser examples use local in-memory state, with explicit local downloads where provided. No accounts, telemetry, live anime imagery, external APIs or background services are required. A refresh restores the sample state; Existing local file definitions are separate from communication and new test verification intercepts local Blob data without creating files. Host or browser extensions may have their own policies outside this code.
 
-[LICENSE](LICENSE) applies to original software only. The source includes original generated fan-inspired illustrations; anime names, character likenesses and related rights remain with their respective owners. Historical v0.1.0 used neutral replacement assets. Strict proposed v0.2.0 excludes all artwork including replacements, HTML and held named-runtime controls. This project is unofficial and is not sponsored or endorsed. Do not reuse anime IP under the mistaken assumption that MIT licenses it.
+[LICENSE](LICENSE) applies to original software only. The source includes original generated fan-inspired illustrations; anime names, character likenesses and related rights remain with their respective owners. Historical v0.1.0 used neutral replacement assets. Verified strict GitHub v0.2.0 excludes all artwork including replacements, HTML and held named-runtime controls. This project is unofficial and is not sponsored or endorsed. Do not reuse anime IP under the mistaken assumption that MIT licenses it.
 
 ## Further reading
 
@@ -403,3 +403,11 @@ The browser examples use local in-memory state, with explicit local downloads wh
 - [Release and package boundary](docs/release.md), [art and attribution](docs/artwork.md), [maintenance](docs/maintenance.md).
 
 - [Strict package inventory](docs/packages.md), [Privacy](PRIVACY.md), [Notice](NOTICE.md).
+
+## Verified distribution
+
+30 new public GitHub package versions and named prereleases (29 individual controls and umbrella), with 90 exact verified release attachments. The 32 historical -code v0.1.0 packages and original release with 34 explicit attachments remain unchanged. 60 npm-ready archives across personal and organization scopes are prepared offline, not submitted. [Exact release evidence](docs/STAGING-INVENTORY.md).
+
+    npm install @brajesh31-dev/wild-last-boss-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+[Umbrella v0.2.0 archive](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/releases/download/v0.2.0/brajesh31-dev-wild-last-boss-fan-ui-0.2.0.tgz) · [Celestial Tea Tray v0.2.0 archive](https://github.com/brajesh31-dev/wild-last-boss-fan-ui/releases/download/celestial-tea-tray-v0.2.0/brajesh31-dev-wild-last-boss-celestial-tea-tray-0.2.0.tgz). Both downloaded without authentication, matched the recorded SHA-256 and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; the versioned public download is separate.
