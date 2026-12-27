@@ -34,3 +34,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Recalculate denominator if book page limits change and keep max attributes synchronized.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Three ranges max20/30/50 model pages; meter total sum of raw page values against100, not average of per-book ratios. Each card has native progress with different max. No actual reading records, performance evaluation or digital library. Native labels and per-book text count; progress visuals supplement summary, no assumed accessibility certification. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
