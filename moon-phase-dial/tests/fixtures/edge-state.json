@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "component": "moon-phase-dial",
+  "scenario": "Toy silhouette endpoints and clipping, not astronomical prediction.",
+  "sourceSha256": "cd3c61292c959b15f8b592e0747216d86c99ded217a1e491d1695e635d693e1a",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/8 SILHOUETTES"
+    },
+    {
+      "kind": "text",
+      "selector": "#name",
+      "expected": "New"
+    },
+    {
+      "kind": "count",
+      "selector": "#phase > circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#step",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#name",
+          "expected": "Waxing crescent"
+        },
+        {
+          "kind": "count",
+          "selector": "#phase > circle",
+          "expected": 2
+        },
+        {
+          "kind": "count",
+          "selector": "#phase clipPath",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#scale",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#phase > circle:first-of-type",
+          "name": "r",
+          "expected": "40"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/8 SILHOUETTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#step",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#name",
+          "expected": "Full"
+        },
+        {
+          "kind": "count",
+          "selector": "#phase > circle",
+          "expected": 1
+        },
+        {
+          "kind": "count",
+          "selector": "#phase clipPath",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#step",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#name",
+          "expected": "Waning crescent"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8/8 SILHOUETTES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
