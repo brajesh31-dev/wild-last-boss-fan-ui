@@ -32,3 +32,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Change quota independently of tray size, update rejection text and test.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Six empty decorative slots, at most two of each selected token. Clicking empty inserts selected token unless cap; occupied click clears regardless selection. Clear empties all, previous status may persist. No beverage, cooking or actual service. Generated Cup buttons name index/token/empty; accepted redraw restores focus. Text count and rejection status separate. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
