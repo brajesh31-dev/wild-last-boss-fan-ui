@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "component": "reflection-ledger",
+  "scenario": "Synthetic local note sorted by date; hidden records still enable intended export without download.",
+  "sourceSha256": "5ab4abb261bde60cbe59a2b7c3e2f75eab39c2613fc0409fd97b59e93b977af8",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/0 ENTRIES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#export",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#note",
+        "value": "Paper sample"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#note",
+          "expected": "Paper sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": "2026-07-20"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#date",
+          "expected": "2026-07-20"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 ENTRIES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": false
+        },
+        {
+          "kind": "value",
+          "selector": "#note",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "unmatched"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 ENTRIES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "PAPER"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#journal .row button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/0 ENTRIES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#export",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
