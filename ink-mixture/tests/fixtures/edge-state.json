@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-mixture",
+  "scenario": "Encoded RGB endpoint and midpoint rounding, not physical pigment.",
+  "sourceSha256": "80ef083dd085d86629ed463d2ff5be58beb8838cf75360835a6fb1e4b44fdc13",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "50% B"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50% B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "#808080"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#mixing",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "#000000"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0% B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#mixing",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "#ffffff"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100% B"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
