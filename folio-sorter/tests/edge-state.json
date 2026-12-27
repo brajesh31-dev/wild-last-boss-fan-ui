@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-sorter",
+  "sourceSha256": "bc90cc062f948ff546d82d674792d65999568dde0b94711c74ac596b0f62aed7",
+  "scenario": "Immutable tuples sorted by selected key (title locale, numeric age/pages) and reverse flag. Tie comparator uses original index after sign reversal, preserving original order in either direction. New key retains reverse flag. No actual catalog or astronomical data.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "ASCENDING"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#list .card:first-child",
+          "expected": "Vela · 4 · 7"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#dir"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#list .card:nth-child(2)",
+          "expected": "Amber · 9 · 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#dir"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#list .card:first-child",
+          "expected": "Lyra · 20 · 3"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
