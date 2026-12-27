@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "moon-calligraphy",
+  "scenario": "Literal text and direction independent of blank content.",
+  "sourceSha256": "38fe263fc52fa33315f686d2fa9546302f35b740d6b34f256267a5f4db77efa9",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "24 PX · HORIZONTAL"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#words",
+        "value": "Paper sample"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#letter",
+          "expected": "Paper sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#direction",
+        "value": "vertical-rl"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX · VERTICAL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "42"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "42 PX · VERTICAL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#words",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#letter",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "42 PX · VERTICAL"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
