@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "component": "star-memory",
+  "scenario": "Mismatch remains visible until next unmatched card, reset fixed order.",
+  "sourceSha256": "9db5ed017a5f9124b260fb9385b91f9a1ab532a87536fa6175a6293f4f8a698c",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 PAIRS · 0 MOVES"
+    },
+    {
+      "kind": "count",
+      "selector": "#cards button",
+      "expected": 8
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#cards button:first-child",
+          "name": "aria-label",
+          "expected": "Card 1 Moon"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 PAIRS · 1 MOVES"
+        },
+        {
+          "kind": "count",
+          "selector": "#cards button:disabled",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards button:nth-child(6)"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#cards button:first-child",
+          "name": "aria-label",
+          "expected": "Card 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 PAIRS · 2 MOVES"
+        },
+        {
+          "kind": "count",
+          "selector": "#cards button:disabled",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 PAIRS · 0 MOVES"
+        },
+        {
+          "kind": "count",
+          "selector": "#cards button:disabled",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
