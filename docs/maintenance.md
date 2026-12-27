@@ -48,7 +48,7 @@ Removing a component is potentially consequential for existing links and package
 
 Keep original generated fan-inspired images and their rights notices. Do not add official screenshots, logos, copyrighted frames or recordings. If refreshing illustration, ensure the output matches the intended scene and is genuinely distinct. Verify SHA256 uniqueness and image decoding. The hero asset's five-column sprite arrangement must remain aligned with archivists. Other visuals often use decorative CSS background images; changes can affect cropping or shape. Inspect actual screenshots after replacing art.
 
-Code-only release staging uses neutral SVG placeholders and avoids original image bytes. If a new image extension is introduced, update release validation to exclude it and test the code-only app. Do not claim MIT transfers rights to fan imagery or anime IP.
+Historical neutral v0.1.0 archives and -code versions preserved. Strict v0.2.0 omits all HTML/art/neutral replacements/examples/new declarations/media. Held Curator and Librarian Roll. Exact allowed files and original bytes plus actual installed response evidence; no source fallback. Do not claim MIT transfers rights to fan imagery or anime IP.
 
 ## Versioning and published package integrity
 
@@ -69,7 +69,7 @@ See [security threat model](threat-model.md) and [contributor testing](contribut
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Manor Lending
 
