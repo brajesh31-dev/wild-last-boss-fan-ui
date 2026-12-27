@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "component": "atlas-exhibit-poster",
+  "scenario": "Decorative local typography accepts blanks without changing theme/layout.",
+  "sourceSha256": "f527258a15d6f2232a27985326f84b3797126ab328a4c2480bf1ba1018102003",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "GOLD · PORTRAIT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper sample"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title-out",
+          "expected": "Paper sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#date-out",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#layout",
+        "value": "Landscape"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "GOLD · LANDSCAPE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "Teal"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TEAL · LANDSCAPE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title-out",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TEAL · LANDSCAPE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
