@@ -33,3 +33,7 @@ The scenario in [test.cjs](test.cjs) contains component-specific assertions. The
 Add tag strings but preserve cap and accessible pressed state.
 
 Adding an input requires review of its default, valid options and any event callback. A direct JavaScript assignment to a field value is not equivalent to a user interaction; dispatch the correct input and change events or use native browser automation. Update the schema and browser assertions when behavior changes. Do not treat these fictional examples as records of real users or data about real celestial objects.
+
+## Additional native boundary
+
+Six fixed decorative tags in Set, limit three. Fourth distinct rejected with status, selected tag click removes even at cap. Remove/re-add changes insertion order. Clear empties Set, export disabled empty; explicit local JSON stores current Set order, fixture does not export. Fictional tag choices, no navigation or actual data. Named pressed buttons restore focus on accepted toggle; status can remain stale after successful changes. The [new static edge contract](tests/edge-contract.cjs) validates exact source hash and native action schema without browser execution.
