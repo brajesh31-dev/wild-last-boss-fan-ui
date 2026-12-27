@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "component": "atlas-itinerary",
+  "scenario": "Fictional paper station totals, duplicates and LIFO removal.",
+  "sourceSha256": "bfd6688870b715cf16f3a924197aacb2d2a74eb3c35622a0994f5980f6a4404a",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 STATIONS"
+    },
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "0 minutes"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#stop",
+        "value": "Tea nook"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        },
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "10 minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Station already in itinerary"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#stop",
+        "value": "Star prints"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "10 minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "35 minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "10 minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "0 minutes"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; no real downloads or external actions"
+}
