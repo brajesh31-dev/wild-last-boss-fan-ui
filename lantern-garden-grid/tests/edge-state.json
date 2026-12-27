@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-garden-grid",
+  "sourceSha256": "6aa5394d7ebc1ba5f6b2a5ef857c07d421a17ecf5a7b76dc6f5d818e99cc979b",
+  "scenario": "Nine decorative cells, filling empty inserts selected color if no orthogonal adjacent same color; diagonals allowed, mixed colors adjacent allowed. Clicking occupied clears regardless selected color. Rejected placement no state change; previous status may persist. No physical lighting/real garden.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/9 LANTERNS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 2 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Adjacent color already present"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 5 empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 Violet"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/9 LANTERNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/9 LANTERNS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expectations; hosted/browser verification pending; existing tests unchanged"
+}
