@@ -19,7 +19,7 @@ The root gallery and standalone app are static files served by a web origin or l
 
 The component code accepts input values via native form controls and turns them into DOM text, numeric values, style attributes or known SVG geometry. Those inputs are untrusted, even when they are fictional. Current render helpers create known elements with textContent instead of inserting arbitrary HTML. User-generated data in a journal remains local until explicitly exported as a Blob download. The app does not receive remote messages, perform server requests, or upload records.
 
-The package/release layer is a separate trust boundary. Illustrated manifests are private, and the code-only staging tool copies approved source into temporary output, replacing original images with neutral placeholders. Publishable stage manifests are distinct packages and become publishable only in temporary storage. Manual publication workflows run with limited GitHub permissions and use a short-lived job token; normal static verification is read-only.
+The package/release layer is a separate trust boundary. Illustrated manifests are private, and the historical neutral staging tool copies approved source into temporary output, replacing original images with neutral placeholders. Publishable stage manifests are distinct packages and become publishable only in temporary storage. Manual publication workflows run with limited GitHub permissions and use a short-lived job token; normal static verification is read-only.
 
 ## Threats and mitigations
 
@@ -34,12 +34,12 @@ The package/release layer is a separate trust boundary. Illustrated manifests ar
 | Existing version overwritten | Publisher checks registry integrity, skips identical version, refuses differing existing version, stops on uncertain lookup. | Partial multi-package publication can occur if a later package fails; reconcile actual registry state before retry. |
 | Stale/dependency advisory | Locked integrity metadata, scheduled read-only audit, pinned Actions, manual reviewed upgrades. | Advisories can appear after a successful audit; zero findings is point-in-time. |
 | Unwanted manual branches | One permanent main branch for ordinary owner work; read-only security audit supplements dependency alerts and automatic security updates. | Genuine service-proposed update pull requests can introduce temporary review branches; prioritize security review and integration, never suppress alerts or automated security fixes to enforce a branch count. |
-| Artwork rights leakage | Code-only packages contain neutral SVG placeholders, explicit rights notices, checks reject image files. | GitHub automatically exposes repository source archives for releases; they may contain already-public repository art and are not code-only attachments. |
+| Artwork rights leakage | Historical neutral assets preserved; strict excludes all artwork and HTML and holds fixed named/art runtime. Exact original code allowlist. | GitHub automatically exposes repository source archives for releases; they may contain already-public repository art and are not code-only attachments. |
 
 ## Input validation scope
 
 The app validates constraints that are meaningful to each fictional control:
-- the hero rejects duplicate desk or color assignment;
+- the hero rejects duplicate star assignment;
 - interval planners reject blank, reversed or overlapping same-day windows;
 - integer calculators validate bounded integer inputs;
 - selected-tag and sequence models avoid duplicates;
@@ -52,7 +52,7 @@ Not all controls share the same constraints. Decorative previews may intentional
 
 The security checker inspects 32 production manifests for private status, zero production dependencies, absence of automatic package lifecycle scripts, and selected runtime script/network primitives. The contract checker verifies 31 standalone contracts, declared paths, scenario modules, and distinct WebP hashes including cover. A read-only advisory audit checks the locked development dependencies. At the verified run it returned zero vulnerabilities; future findings are possible.
 
-The original and code-only browser suites exercise actual local UI actions, downloads and image decoding at three widths, with errors and overflow checks. This is functional regression testing. It does not test malicious browser extensions, hostile host origins, arbitrary third-party scripts, all XSS payloads, server infrastructure, account compromise or formal application security compliance. No penetration test, SAST certification or threat-model sign-off by an independent auditor is claimed.
+Historical original and neutral browser suites exercised native local actions, local downloads and image decoding at three widths, with errors and overflow checks. This is functional regression testing. It does not test malicious browser extensions, hostile host origins, arbitrary third-party scripts, all XSS payloads, server infrastructure, account compromise or formal application security compliance. No penetration test, SAST certification or threat-model sign-off by an independent auditor is claimed.
 
 ## Incident and change response
 
@@ -67,7 +67,7 @@ See Release runbook, Maintenance and the per-component API references for state 
 
 ### Constellation Curator
 
-Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select Ruphas and assign Lyra; select Dina, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
+Assign each of five archivists a unique star and connect their five stars into a constellation route. Undo edits and validate completeness. Select first illustrated archivist and assign Lyra; select second archivist, try Lyra and observe the rejection; assign Vela instead; assign Carina, Cygnus, Draco to the other three; check, reverse and undo. The SVG shows a polyline and the summary reaches 5/5 STARS · FORWARD after undo. An occupied star rejects assignment without mutating the route; incomplete validation does not change assignments. For the implementation contract refer to the [component API](../constellation-curator/API.md) and [standalone example](../constellation-curator/example.html).
 
 ### Atlas Bookmarks
 
@@ -79,7 +79,7 @@ Explore a purely decorative symmetric star silhouette with point count, inner ra
 
 ### Desk Constellation
 
-Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others. Seat Aster North, reject Mira North, seat Mira East, move Aster South. Two scholars remain seated, North becomes empty. A destination occupied by another scholar rejects before old position is cleared. For the implementation contract refer to the [component API](../desk-constellation/API.md) and [standalone example](../desk-constellation/example.html).
+Assign fictional scholars to four desks uniquely; moving a scholar frees their prior desk without losing others. Seat first neutral host choice North, reject second North, seat second East, move first South. Two scholars remain seated, North becomes empty. A destination occupied by another scholar rejects before old position is cleared. For the implementation contract refer to the [component API](../desk-constellation/API.md) and [standalone example](../desk-constellation/example.html).
 
 ### Ink Mixture
 
@@ -91,4 +91,7 @@ Select eight illustrative moon silhouettes and independently adjust decorative s
 
 ### Night Garden Gradient
 
-Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Set 120 degrees and midpoint 70%; export CSS. Summary and CSS export contain matching angle and midpoint. Stop stays between 10 and 90; color input sanitizes hex. For the implementation contract refer to the [component API](../night-garden-gradient/API.md) and [standalone example](../night-garden-gradient/example.html).
+Preview a three-stop decorative gradient using personal colors, angle and movable midpoint. Set 120 degrees and midpoint 70%; inspect the preview and summary. Summary and preview contain matching angle and midpoint; existing optional CSS payload definition separate. Stop stays between 10 and 90; color input sanitizes hex. For the implementation contract refer to the [component API](../night-garden-gradient/API.md) and [standalone example](../night-garden-gradient/example.html).
+
+
+Historical v0.1.0: 32 public -code versions and one release with 34 explicit assets (32 archives plus integrity documents), neutral HTML/SVG edition, preserved. Strict proposed v0.2.0 uses 29 eligible exact original JS/CSS controls plus umbrella with reviewed existing generic type-only declarations, approved code-focused docs/license/metadata. Constellation Curator held fixed CSS WebP/named JS; Librarian Roll held named runtime. Desk Constellation generic host options must be neutral, no named source HTML values in candidate. New unsuffixed identities @brajesh31-dev/wild-last-boss-<slug> and @brajesh31-dev/wild-last-boss-fan-ui. Three forms (GitHub organization, personal npm, organization npm), 30 each, 90 conditional offline variants (60 offline npm forms, staging deferred). New strict excludes all HTML/art/neutral replacements/examples/new declarations/protected names/media/audio/tools/dependencies. Original private illustrated manifests and source/art remain; do not rewrite to force eligibility. No new publication claimed. Actual installed response bytes, paths and archive digest; no source fallback. New browser checks intercept Blob data without generating files. No actual records, finance, navigation, health, booking or communication.
